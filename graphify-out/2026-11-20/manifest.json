@@ -1,0 +1,2890 @@
+{
+  "Hephaestus/.github/workflows/ci.yml": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.6424682,
+    "ast_hash": "c50568535306221d998e70479e45b15c",
+    "semantic_hash": "c50568535306221d998e70479e45b15c"
+  },
+  "Hephaestus/.vscode/settings.json": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.6428366,
+    "ast_hash": "8dce971872cef0571cd89fa69517ed84",
+    "semantic_hash": "8dce971872cef0571cd89fa69517ed84",
+    "ast_empty": true
+  },
+  "Hephaestus/apps/api/app/__init__.py": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.642842,
+    "ast_hash": "02585499de0661cd65c849c268979375",
+    "semantic_hash": "02585499de0661cd65c849c268979375"
+  },
+  "Hephaestus/apps/api/app/compiler.py": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.6430197,
+    "ast_hash": "82710f7863bbb6a383cb06f6fa8e105d",
+    "semantic_hash": "82710f7863bbb6a383cb06f6fa8e105d"
+  },
+  "Hephaestus/apps/api/app/config.py": {
+    "mtime": 1794982262.4289799,
+    "seen": 1795064754.7184532,
+    "ast_hash": "50056b324469b3a5193ecc4330638c4c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/db.py": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.6433778,
+    "ast_hash": "0fd05b503eff20d32c20aeab72dbe66b",
+    "semantic_hash": "0fd05b503eff20d32c20aeab72dbe66b"
+  },
+  "Hephaestus/apps/api/app/deps.py": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794892256.643522,
+    "ast_hash": "e289c6813b43026bcee0252c6fa028ff",
+    "semantic_hash": "e289c6813b43026bcee0252c6fa028ff"
+  },
+  "Hephaestus/apps/api/app/hephaestus.py": {
+    "mtime": 1794982262.4289799,
+    "seen": 1795064754.7190218,
+    "ast_hash": "0d2e5437c688105490559051dbdcd571",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/main.py": {
+    "mtime": 1794909817.8547022,
+    "seen": 1794913959.948229,
+    "ast_hash": "1af91733110ab0a7e862f28a91579ec1",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/env.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6444128,
+    "ast_hash": "edccd93af5597914b3a1b87ce9f99cfe",
+    "semantic_hash": "edccd93af5597914b3a1b87ce9f99cfe"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261111_35bc197cad31_baseline_schema.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6446543,
+    "ast_hash": "e1b71f43e11c46b2cbe27918c2f926bb",
+    "semantic_hash": "e1b71f43e11c46b2cbe27918c2f926bb"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261111_76046186d824_sso_connections_domains_identities.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6448936,
+    "ast_hash": "e2c46cc93fd80dca84d32fcef6742cc1",
+    "semantic_hash": "e2c46cc93fd80dca84d32fcef6742cc1"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261112_9c4e1a7b2d30_row_level_security.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6450977,
+    "ast_hash": "6a88c921ad71bb89cd11107f97a96ff7",
+    "semantic_hash": "6a88c921ad71bb89cd11107f97a96ff7"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261112_b7e2c91d4a55_data_sources_company_databases.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.645318,
+    "ast_hash": "eda183f7df911be904de290f1c818e9e",
+    "semantic_hash": "eda183f7df911be904de290f1c818e9e"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261113_a7c4e2b9d151_platform_settings.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.645521,
+    "ast_hash": "ebdeff935ccd32f9b4e267a4f6f5cd34",
+    "semantic_hash": "ebdeff935ccd32f9b4e267a4f6f5cd34"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261113_c3d81f0a6e27_data_source_dictionary.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6457977,
+    "ast_hash": "98509a86193caa54b5fa10fc0c5b64ce",
+    "semantic_hash": "98509a86193caa54b5fa10fc0c5b64ce"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261113_d4f2a8c61b90_tasks_work_queue.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.646027,
+    "ast_hash": "724759ac79791363a652016fa0ab3bb6",
+    "semantic_hash": "724759ac79791363a652016fa0ab3bb6"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261113_e5a9c3d72f14_record_changes_and_write_login.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6462843,
+    "ast_hash": "00b2e42b6ce3dda5aeb110742cbc34d9",
+    "semantic_hash": "00b2e42b6ce3dda5aeb110742cbc34d9"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261113_f6b1d4e83a25_contact_preferences.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6464932,
+    "ast_hash": "8d1aa1f0a5fe27aaad7d9e68accb82cd",
+    "semantic_hash": "8d1aa1f0a5fe27aaad7d9e68accb82cd"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_a8c3e6b0d2f7_app_runs.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.646692,
+    "ast_hash": "2bef0748dc226bb23655d442d88b9019",
+    "semantic_hash": "2bef0748dc226bb23655d442d88b9019"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_b3d9e1f4c2a7_auth_tokens_and_verification.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6468856,
+    "ast_hash": "c7a027b3c6de73fcf8ca063e3e0588c4",
+    "semantic_hash": "c7a027b3c6de73fcf8ca063e3e0588c4"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_c4e8a2d6f1b3_kill_switch.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6470141,
+    "ast_hash": "7a4331b0b7d04499a5cee9c485ccff78",
+    "semantic_hash": "7a4331b0b7d04499a5cee9c485ccff78"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_d5f9b3e7a2c4_ownership_and_permissions.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6471205,
+    "ast_hash": "a0ba1f7083746aad5958260574d4fd33",
+    "semantic_hash": "a0ba1f7083746aad5958260574d4fd33"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_e6a1c4f8b3d5_agent_cards.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6472812,
+    "ast_hash": "187e3c48d92638b949696f0ff682bb08",
+    "semantic_hash": "187e3c48d92638b949696f0ff682bb08"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261114_f7b2d5a9c1e6_apps.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6474068,
+    "ast_hash": "1926c61317c0c55402fa3809c012f78e",
+    "semantic_hash": "1926c61317c0c55402fa3809c012f78e"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_a6c2e8f0b3d4_graph_syncs.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6475136,
+    "ast_hash": "d3beb9c6a8e59a5b5c4c2fbf780627e3",
+    "semantic_hash": "d3beb9c6a8e59a5b5c4c2fbf780627e3"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_b7d3f9a1c4e5_knowledge_page_vectors.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.647618,
+    "ast_hash": "4eb3435b44d4b348b86fa86795ec706c",
+    "semantic_hash": "4eb3435b44d4b348b86fa86795ec706c"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_b9d4f7c1e3a8_knowledge.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6477401,
+    "ast_hash": "e85ebca35b4db36624be513654db73aa",
+    "semantic_hash": "e85ebca35b4db36624be513654db73aa"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_c1e5a8d2f4b9_knowledge_document_review.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6478689,
+    "ast_hash": "097a2ba57e97d68955220b570ba2219c",
+    "semantic_hash": "097a2ba57e97d68955220b570ba2219c"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_d2f6b9e3a5c1_data_stores.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6479769,
+    "ast_hash": "b16abf5b5378bcb034d3e5dddc174b98",
+    "semantic_hash": "b16abf5b5378bcb034d3e5dddc174b98"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_e3a7c0f4b6d2_ontology.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6481228,
+    "ast_hash": "8a4af8a476b01c93839367de1043d61f",
+    "semantic_hash": "8a4af8a476b01c93839367de1043d61f"
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261115_f4b8d1a5c7e3_action_requests.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6482675,
+    "ast_hash": "5d5e5c8c01c3dba2a881c4722a123f77",
+    "semantic_hash": "5d5e5c8c01c3dba2a881c4722a123f77"
+  },
+  "Hephaestus/apps/api/app/models.py": {
+    "mtime": 1794985611.3944826,
+    "seen": 1795064754.72252,
+    "ast_hash": "143264a241f090c8bfb538b3ba31c159",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/rate_limiter.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6485338,
+    "ast_hash": "bc69508f0cc8bfc720d30dad292d478e",
+    "semantic_hash": "bc69508f0cc8bfc720d30dad292d478e"
+  },
+  "Hephaestus/apps/api/app/routes/__init__.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6486497,
+    "ast_hash": "4ab36936b04e8d525931fec9547ec8e2",
+    "semantic_hash": "4ab36936b04e8d525931fec9547ec8e2"
+  },
+  "Hephaestus/apps/api/app/routes/actions.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6487675,
+    "ast_hash": "1246ee82515ff34b1e90a31a0d4d7a1f",
+    "semantic_hash": "1246ee82515ff34b1e90a31a0d4d7a1f"
+  },
+  "Hephaestus/apps/api/app/routes/apps.py": {
+    "mtime": 1794914767.8626027,
+    "seen": 1794978249.6651418,
+    "ast_hash": "98fa9789ba906c6ccd7f2796e99adfcc",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/audit.py": {
+    "mtime": 1794914259.023028,
+    "seen": 1794978249.6651447,
+    "ast_hash": "7b8255e6b0ac3d9cf20dd30c1c2bf3e9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/auth.py": {
+    "mtime": 1794913314.2881181,
+    "seen": 1794913959.9533336,
+    "ast_hash": "801d632e30e772879db8e6da5bcfd93d",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/consent.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6493254,
+    "ast_hash": "af1220ac5772406439330fd5c384e473",
+    "semantic_hash": "af1220ac5772406439330fd5c384e473"
+  },
+  "Hephaestus/apps/api/app/routes/credentials.py": {
+    "mtime": 1794912671.1767678,
+    "seen": 1794913959.9534721,
+    "ast_hash": "9e4e952b9ec563dad1c9d25d237fdd53",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/data_sources.py": {
+    "mtime": 1794912401.769623,
+    "seen": 1794913959.9534748,
+    "ast_hash": "dd133096a08015fc635bb5d55c362822",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/files.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6499999,
+    "ast_hash": "4ba840cc0cdcc4e09724596b05d08540",
+    "semantic_hash": "4ba840cc0cdcc4e09724596b05d08540"
+  },
+  "Hephaestus/apps/api/app/routes/fleet.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.6502056,
+    "ast_hash": "819e93f9b2db3b573597c883a85a3cea",
+    "semantic_hash": "819e93f9b2db3b573597c883a85a3cea"
+  },
+  "Hephaestus/apps/api/app/routes/graphs.py": {
+    "mtime": 1794832352.503882,
+    "seen": 1794892256.650514,
+    "ast_hash": "b4faf6530c581eccae8307be2e47538b",
+    "semantic_hash": "b4faf6530c581eccae8307be2e47538b"
+  },
+  "Hephaestus/apps/api/app/routes/hephaestus.py": {
+    "mtime": 1794982262.4304993,
+    "seen": 1795064754.7239773,
+    "ast_hash": "616b20112963b38e3f35d24d45ce021e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/integrations.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6508765,
+    "ast_hash": "379883a3ae70765af9a1e29a261d6ae2",
+    "semantic_hash": "379883a3ae70765af9a1e29a261d6ae2"
+  },
+  "Hephaestus/apps/api/app/routes/internal.py": {
+    "mtime": 1794907394.392987,
+    "seen": 1794908739.3781714,
+    "ast_hash": "23e3bcb867de2d848af210604d442b82",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/knowledge.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6511388,
+    "ast_hash": "88eeb995f6469a081126f9eb22ebf7a6",
+    "semantic_hash": "88eeb995f6469a081126f9eb22ebf7a6"
+  },
+  "Hephaestus/apps/api/app/routes/memory.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.651261,
+    "ast_hash": "deeca7ab06e7753a63acd18941e9c7ee",
+    "semantic_hash": "deeca7ab06e7753a63acd18941e9c7ee"
+  },
+  "Hephaestus/apps/api/app/routes/messages.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6514053,
+    "ast_hash": "cdb0b424cb505d88d339a3b1aadfed2c",
+    "semantic_hash": "cdb0b424cb505d88d339a3b1aadfed2c"
+  },
+  "Hephaestus/apps/api/app/routes/node_types.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6515474,
+    "ast_hash": "3d9b8d98db942d74a87e78bc54071db1",
+    "semantic_hash": "3d9b8d98db942d74a87e78bc54071db1"
+  },
+  "Hephaestus/apps/api/app/routes/ontology.py": {
+    "mtime": 1794909281.6143072,
+    "seen": 1794913959.954857,
+    "ast_hash": "051808a0d64a703795d91cc5422ff59f",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/platform.py": {
+    "mtime": 1794913054.6813526,
+    "seen": 1794913959.9548597,
+    "ast_hash": "695692ebf4781513f5d3fccb7b17e3f6",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/public_triggers.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6518848,
+    "ast_hash": "36244a84f0fd3e985f09b83891635f66",
+    "semantic_hash": "36244a84f0fd3e985f09b83891635f66"
+  },
+  "Hephaestus/apps/api/app/routes/retention.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6520398,
+    "ast_hash": "8568d019cce9ad77cd98d15627b9cba0",
+    "semantic_hash": "8568d019cce9ad77cd98d15627b9cba0"
+  },
+  "Hephaestus/apps/api/app/routes/runs.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6521506,
+    "ast_hash": "faa0f5a4d7f78e7e1b3987133b1e764b",
+    "semantic_hash": "faa0f5a4d7f78e7e1b3987133b1e764b"
+  },
+  "Hephaestus/apps/api/app/routes/sso.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.652257,
+    "ast_hash": "a70c0746f9a6930c2a8f705b2f340196",
+    "semantic_hash": "a70c0746f9a6930c2a8f705b2f340196"
+  },
+  "Hephaestus/apps/api/app/routes/tasks.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6523583,
+    "ast_hash": "1e631d2d31b761ae204ec1acfb8c3c44",
+    "semantic_hash": "1e631d2d31b761ae204ec1acfb8c3c44"
+  },
+  "Hephaestus/apps/api/app/routes/usage.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6524878,
+    "ast_hash": "0cb6fa789fabf282ceb3ea4d4d8e0ef1",
+    "semantic_hash": "0cb6fa789fabf282ceb3ea4d4d8e0ef1"
+  },
+  "Hephaestus/apps/api/app/routes/workspaces.py": {
+    "mtime": 1794985611.3985386,
+    "seen": 1795064754.7269943,
+    "ast_hash": "7dc7fdfceecd02ed9b5161ccd94704a4",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/schemas.py": {
+    "mtime": 1794985611.3985386,
+    "seen": 1795064754.7269979,
+    "ast_hash": "386b7ea42af0e4fda70b0763f6f14d55",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/seed_test_accounts.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.652802,
+    "ast_hash": "1747eee4a552f347849a53083029e25e",
+    "semantic_hash": "1747eee4a552f347849a53083029e25e"
+  },
+  "Hephaestus/apps/api/app/services/__init__.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.652908,
+    "ast_hash": "fe584fcb3f2aee979f6e662915e16083",
+    "semantic_hash": "fe584fcb3f2aee979f6e662915e16083"
+  },
+  "Hephaestus/apps/api/app/services/actions.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6530266,
+    "ast_hash": "55b86fc334021c171840e26416451c20",
+    "semantic_hash": "55b86fc334021c171840e26416451c20"
+  },
+  "Hephaestus/apps/api/app/services/app_blocks.py": {
+    "mtime": 1794914751.5589294,
+    "seen": 1794978249.668552,
+    "ast_hash": "303cb3190399c97d626c5c33340a5787",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/app_data.py": {
+    "mtime": 1794914751.6352425,
+    "seen": 1794978249.668554,
+    "ast_hash": "666d7a17d19ebfd0063d22cfec4fddb3",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/app_theme.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.653328,
+    "ast_hash": "94ff85b0b9caf7444ca1f06bf639a36b",
+    "semantic_hash": "94ff85b0b9caf7444ca1f06bf639a36b"
+  },
+  "Hephaestus/apps/api/app/services/apps.py": {
+    "mtime": 1794985611.3965125,
+    "seen": 1795064754.7280233,
+    "ast_hash": "6a92782460ae54825e28a761501f7272",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/audit.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6535401,
+    "ast_hash": "247ecd3ac29044cda8fd2ccd6d0a37a6",
+    "semantic_hash": "247ecd3ac29044cda8fd2ccd6d0a37a6"
+  },
+  "Hephaestus/apps/api/app/services/auth.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6536446,
+    "ast_hash": "a8806d527f0f60db0b554bea1f9c00e4",
+    "semantic_hash": "a8806d527f0f60db0b554bea1f9c00e4"
+  },
+  "Hephaestus/apps/api/app/services/authz.py": {
+    "mtime": 1794985611.3955016,
+    "seen": 1795064754.7282643,
+    "ast_hash": "ccfed09836af3d085455f8757d451a4b",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/common.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6539807,
+    "ast_hash": "5ed91a9667766f2314c6c77ac55ed93b",
+    "semantic_hash": "5ed91a9667766f2314c6c77ac55ed93b"
+  },
+  "Hephaestus/apps/api/app/services/consent.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6541452,
+    "ast_hash": "e5235618a49264102519106774e16438",
+    "semantic_hash": "e5235618a49264102519106774e16438"
+  },
+  "Hephaestus/apps/api/app/services/credentials.py": {
+    "mtime": 1794912763.7404687,
+    "seen": 1794913959.9582255,
+    "ast_hash": "bdf9c956983d665d1e33ccd43c4176ea",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/data_sources.py": {
+    "mtime": 1794912763.7418184,
+    "seen": 1794913959.9582276,
+    "ast_hash": "d29669cc89d974a1afcb4c83991adc59",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/data_stores.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6545398,
+    "ast_hash": "568591179f092138acf1898606cf90b2",
+    "semantic_hash": "568591179f092138acf1898606cf90b2"
+  },
+  "Hephaestus/apps/api/app/services/data_writes.py": {
+    "mtime": 1794912380.479394,
+    "seen": 1794913959.958351,
+    "ast_hash": "2485f76a61b4db1e81b880802a938331",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/editions.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.65479,
+    "ast_hash": "6dd54b86cbf5954567e480f8828e5294",
+    "semantic_hash": "6dd54b86cbf5954567e480f8828e5294"
+  },
+  "Hephaestus/apps/api/app/services/embeddings.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.654988,
+    "ast_hash": "936b178a512a3ecd751a6d18cab0e1f0",
+    "semantic_hash": "936b178a512a3ecd751a6d18cab0e1f0"
+  },
+  "Hephaestus/apps/api/app/services/events.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6551044,
+    "ast_hash": "e1d15f3d0b0cbafa9c1166e91663bb5d",
+    "semantic_hash": "e1d15f3d0b0cbafa9c1166e91663bb5d"
+  },
+  "Hephaestus/apps/api/app/services/files.py": {
+    "mtime": 1794832352.5197327,
+    "seen": 1794892256.6552534,
+    "ast_hash": "8c31b46e3a2bc1fec7e8bb2df931adfc",
+    "semantic_hash": "8c31b46e3a2bc1fec7e8bb2df931adfc"
+  },
+  "Hephaestus/apps/api/app/services/fleet.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6553712,
+    "ast_hash": "b58350a9a34c3dd0897f433cf6fa3e89",
+    "semantic_hash": "b58350a9a34c3dd0897f433cf6fa3e89"
+  },
+  "Hephaestus/apps/api/app/services/graph_sync.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6554825,
+    "ast_hash": "8a424fe490ff888216dafbc269e8c4ba",
+    "semantic_hash": "8a424fe490ff888216dafbc269e8c4ba"
+  },
+  "Hephaestus/apps/api/app/services/graphs.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6555903,
+    "ast_hash": "179eb93b80208841e7777babb6d165fd",
+    "semantic_hash": "179eb93b80208841e7777babb6d165fd"
+  },
+  "Hephaestus/apps/api/app/services/helix.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.655721,
+    "ast_hash": "e7f076ec146d7d563502dc809c62376a",
+    "semantic_hash": "e7f076ec146d7d563502dc809c62376a"
+  },
+  "Hephaestus/apps/api/app/services/knowledge.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6560447,
+    "ast_hash": "418348588f51669c5da3efc0861f6bb0",
+    "semantic_hash": "418348588f51669c5da3efc0861f6bb0"
+  },
+  "Hephaestus/apps/api/app/services/knowledge_text.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.656299,
+    "ast_hash": "56b1bf98d311518f00cc8450576e0b79",
+    "semantic_hash": "56b1bf98d311518f00cc8450576e0b79"
+  },
+  "Hephaestus/apps/api/app/services/mailer.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6565385,
+    "ast_hash": "7ea9243223535a8d8e43738a775c96f3",
+    "semantic_hash": "7ea9243223535a8d8e43738a775c96f3"
+  },
+  "Hephaestus/apps/api/app/services/memory.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6567342,
+    "ast_hash": "277fc32211a63e9768b834fed3fba25b",
+    "semantic_hash": "277fc32211a63e9768b834fed3fba25b"
+  },
+  "Hephaestus/apps/api/app/services/objects.py": {
+    "mtime": 1794914191.3598816,
+    "seen": 1794978249.6712437,
+    "ast_hash": "9c5b8753b507814d7e41b68b995085f1",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/observability.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6571665,
+    "ast_hash": "f3a5de49bc2f0e71a930b9bcfb030b19",
+    "semantic_hash": "f3a5de49bc2f0e71a930b9bcfb030b19"
+  },
+  "Hephaestus/apps/api/app/services/ontology.py": {
+    "mtime": 1794982262.4315052,
+    "seen": 1795064754.7310052,
+    "ast_hash": "fc9c2f71750607da0da0ba71117e9201",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/passwords.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6573918,
+    "ast_hash": "56ac3f8538af17254532d908281dab27",
+    "semantic_hash": "56ac3f8538af17254532d908281dab27"
+  },
+  "Hephaestus/apps/api/app/services/permissions.py": {
+    "mtime": 1794985611.3965125,
+    "seen": 1795064754.7311432,
+    "ast_hash": "7153bc4d38c8f026816e96607c591387",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/production.py": {
+    "mtime": 1794913035.1635096,
+    "seen": 1794913959.9608781,
+    "ast_hash": "006dc4ba94a85ac7d5af54dfc6958bf0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/quotas.py": {
+    "mtime": 1794912876.4334223,
+    "seen": 1794913959.9608796,
+    "ast_hash": "8e5210e573dd070f961aaee1967a6bbd",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/registry.py": {
+    "mtime": 1794907376.6695957,
+    "seen": 1794908739.387769,
+    "ast_hash": "a90b5b956b085cd24a54ff0c5426f85e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/retention.py": {
+    "mtime": 1794912764.1581476,
+    "seen": 1794913959.9609978,
+    "ast_hash": "2767fb2157551450b0a1377ca39ed3f9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/runs.py": {
+    "mtime": 1794910991.96539,
+    "seen": 1794913959.9610012,
+    "ast_hash": "cdfc06d1ae217587314fdf4dc50a3efe",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/sensitive.py": {
+    "mtime": 1794912617.1990652,
+    "seen": 1794913959.9610026,
+    "ast_hash": "e092da5bf637902638dadcdee1452103",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/sso.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.658933,
+    "ast_hash": "8313a47e15405ed805e785c364501301",
+    "semantic_hash": "8313a47e15405ed805e785c364501301"
+  },
+  "Hephaestus/apps/api/app/services/storage.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6590326,
+    "ast_hash": "224cea1696836afebb92fb0ddd7934aa",
+    "semantic_hash": "224cea1696836afebb92fb0ddd7934aa"
+  },
+  "Hephaestus/apps/api/app/services/store_import.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.659131,
+    "ast_hash": "6ba37f38aeb37e2e67d7947b1b415564",
+    "semantic_hash": "6ba37f38aeb37e2e67d7947b1b415564"
+  },
+  "Hephaestus/apps/api/app/services/tasks.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.659231,
+    "ast_hash": "a23f79f3e220aaf2858e053586c3b258",
+    "semantic_hash": "a23f79f3e220aaf2858e053586c3b258"
+  },
+  "Hephaestus/apps/api/app/services/teams.py": {
+    "mtime": 1794985611.397524,
+    "seen": 1795064754.732535,
+    "ast_hash": "c3ba075d8d4a212637e973618bfb2d4c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/triggers.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6594737,
+    "ast_hash": "a2a20adb1f0aa2344b81624bdaaec94c",
+    "semantic_hash": "a2a20adb1f0aa2344b81624bdaaec94c"
+  },
+  "Hephaestus/apps/api/app/upload_limit.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6595738,
+    "ast_hash": "994d8820805ac851a9b8f8e2e172c946",
+    "semantic_hash": "994d8820805ac851a9b8f8e2e172c946"
+  },
+  "Hephaestus/apps/api/app/utils.py": {
+    "mtime": 1794832352.535735,
+    "seen": 1794892256.6596737,
+    "ast_hash": "a6dc4c8a2320b3b6b9661e9433960fbf",
+    "semantic_hash": "a6dc4c8a2320b3b6b9661e9433960fbf"
+  },
+  "Hephaestus/apps/api/pyproject.toml": {
+    "mtime": 1794982197.9617279,
+    "seen": 1795064754.733205,
+    "ast_hash": "ec43e242878fc4ac3e2f729dc9e11478",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/__init__.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.659899,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/apps/api/tests/conftest.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6599994,
+    "ast_hash": "cce4bd824926af1fe4b6dab5a8ffa6d6",
+    "semantic_hash": "cce4bd824926af1fe4b6dab5a8ffa6d6"
+  },
+  "Hephaestus/apps/api/tests/test_accounts.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6601074,
+    "ast_hash": "30f597c59e86c645fa2962a96e4aee83",
+    "semantic_hash": "30f597c59e86c645fa2962a96e4aee83"
+  },
+  "Hephaestus/apps/api/tests/test_actions.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6602108,
+    "ast_hash": "9086b7d431bfaa021ca9714d32b30db6",
+    "semantic_hash": "9086b7d431bfaa021ca9714d32b30db6"
+  },
+  "Hephaestus/apps/api/tests/test_api.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6603138,
+    "ast_hash": "02239889d60d5b8274e098bac1a57c66",
+    "semantic_hash": "02239889d60d5b8274e098bac1a57c66"
+  },
+  "Hephaestus/apps/api/tests/test_app_charts.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6604187,
+    "ast_hash": "642dac77da4423f9fbfd0fd96cd3f377",
+    "semantic_hash": "642dac77da4423f9fbfd0fd96cd3f377"
+  },
+  "Hephaestus/apps/api/tests/test_app_graph_blocks.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.660521,
+    "ast_hash": "87bfbaeca6bb4f208febe4fc5a4d1a94",
+    "semantic_hash": "87bfbaeca6bb4f208febe4fc5a4d1a94"
+  },
+  "Hephaestus/apps/api/tests/test_app_objects.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6606185,
+    "ast_hash": "c358932a3e46affa2b7d3b13c03cc94c",
+    "semantic_hash": "c358932a3e46affa2b7d3b13c03cc94c"
+  },
+  "Hephaestus/apps/api/tests/test_app_theme.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6607466,
+    "ast_hash": "7722eb769b19be224a3c077ec391dc6a",
+    "semantic_hash": "7722eb769b19be224a3c077ec391dc6a"
+  },
+  "Hephaestus/apps/api/tests/test_apps.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6609466,
+    "ast_hash": "a3e7be7a3a94622b70c1062ee64e562c",
+    "semantic_hash": "a3e7be7a3a94622b70c1062ee64e562c"
+  },
+  "Hephaestus/apps/api/tests/test_audit.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6610706,
+    "ast_hash": "9f3d54b049a942dccb15d84589fafcb2",
+    "semantic_hash": "9f3d54b049a942dccb15d84589fafcb2"
+  },
+  "Hephaestus/apps/api/tests/test_chat_messages.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.661178,
+    "ast_hash": "457e836fef82a0c8cd355f41d11662b8",
+    "semantic_hash": "457e836fef82a0c8cd355f41d11662b8"
+  },
+  "Hephaestus/apps/api/tests/test_consent.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6612842,
+    "ast_hash": "23e4fd5ab7b5439633ec0011ac61ea50",
+    "semantic_hash": "23e4fd5ab7b5439633ec0011ac61ea50"
+  },
+  "Hephaestus/apps/api/tests/test_data_sources.py": {
+    "mtime": 1794911080.0413325,
+    "seen": 1794913959.9636798,
+    "ast_hash": "e6564450dd1502a4c32b3bd1c3238e28",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_data_stores.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6616123,
+    "ast_hash": "69af2363ba49d1550117559bb57a2919",
+    "semantic_hash": "69af2363ba49d1550117559bb57a2919"
+  },
+  "Hephaestus/apps/api/tests/test_editions.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6617177,
+    "ast_hash": "fd63d12408283e62d2b9c7c9150a37de",
+    "semantic_hash": "fd63d12408283e62d2b9c7c9150a37de"
+  },
+  "Hephaestus/apps/api/tests/test_files.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.661823,
+    "ast_hash": "f5166d535a6d984fe87c43e4496f18ae",
+    "semantic_hash": "f5166d535a6d984fe87c43e4496f18ae"
+  },
+  "Hephaestus/apps/api/tests/test_fleet.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6619577,
+    "ast_hash": "f6dab740d86aa14089aee58f5e9320df",
+    "semantic_hash": "f6dab740d86aa14089aee58f5e9320df"
+  },
+  "Hephaestus/apps/api/tests/test_graph_objects.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6620643,
+    "ast_hash": "6326849cccce7de417bfc36dc8973c3e",
+    "semantic_hash": "6326849cccce7de417bfc36dc8973c3e"
+  },
+  "Hephaestus/apps/api/tests/test_graph_routes.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6621668,
+    "ast_hash": "1ac31aa4bc7b6778ee74d95c9fe7e0c1",
+    "semantic_hash": "1ac31aa4bc7b6778ee74d95c9fe7e0c1"
+  },
+  "Hephaestus/apps/api/tests/test_graph_sync.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6622992,
+    "ast_hash": "30989a3438a9d51f8271ea0615b6f33c",
+    "semantic_hash": "30989a3438a9d51f8271ea0615b6f33c"
+  },
+  "Hephaestus/apps/api/tests/test_helix.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.662435,
+    "ast_hash": "96f36966ad4e1d5b52134a7cbdadc9f4",
+    "semantic_hash": "96f36966ad4e1d5b52134a7cbdadc9f4"
+  },
+  "Hephaestus/apps/api/tests/test_knowledge.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6626036,
+    "ast_hash": "a8190bb9af8990c7018700c8457dee2b",
+    "semantic_hash": "a8190bb9af8990c7018700c8457dee2b"
+  },
+  "Hephaestus/apps/api/tests/test_knowledge_pages_meaning.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6627145,
+    "ast_hash": "75be2509a9ff5d80968eae1092663640",
+    "semantic_hash": "75be2509a9ff5d80968eae1092663640"
+  },
+  "Hephaestus/apps/api/tests/test_masking_audit.py": {
+    "mtime": 1794911059.1968558,
+    "seen": 1794913959.9649317,
+    "ast_hash": "c7036f84538c2f370a9b947dcf1b3bd8",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_memory_api.py": {
+    "mtime": 1794901183.8143077,
+    "seen": 1794908739.395745,
+    "ast_hash": "b9ed70ddfd73f43d306cb03b5c6a3953",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_migrations.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.663086,
+    "ast_hash": "c3e75a3a2dc5a14e1c25c0ccada83344",
+    "semantic_hash": "c3e75a3a2dc5a14e1c25c0ccada83344"
+  },
+  "Hephaestus/apps/api/tests/test_oauth_connect.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6631908,
+    "ast_hash": "f12d85c75a7f4eed00b15fc11ced626a",
+    "semantic_hash": "f12d85c75a7f4eed00b15fc11ced626a"
+  },
+  "Hephaestus/apps/api/tests/test_object_count.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6633153,
+    "ast_hash": "4f13c03c4cbc13e75cd9f0af4d216672",
+    "semantic_hash": "4f13c03c4cbc13e75cd9f0af4d216672"
+  },
+  "Hephaestus/apps/api/tests/test_objects.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.663465,
+    "ast_hash": "e5314091af860c9ea39c25019c454b5a",
+    "semantic_hash": "e5314091af860c9ea39c25019c454b5a"
+  },
+  "Hephaestus/apps/api/tests/test_observability.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6635742,
+    "ast_hash": "a14229bd5eb910bbd3a5146391013555",
+    "semantic_hash": "a14229bd5eb910bbd3a5146391013555"
+  },
+  "Hephaestus/apps/api/tests/test_ontology.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.663693,
+    "ast_hash": "e5703fdc73c3fdff2369ae5efc6d3c16",
+    "semantic_hash": "e5703fdc73c3fdff2369ae5efc6d3c16"
+  },
+  "Hephaestus/apps/api/tests/test_permissions.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6638012,
+    "ast_hash": "c22aed8a4e87af322d1d1b593d0dfa23",
+    "semantic_hash": "c22aed8a4e87af322d1d1b593d0dfa23"
+  },
+  "Hephaestus/apps/api/tests/test_production.py": {
+    "mtime": 1794913084.0275345,
+    "seen": 1794913959.9659638,
+    "ast_hash": "4869fab9ea6fc04cc6eb25d8c6aeccad",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_quotas.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6640205,
+    "ast_hash": "26e5a4ad3b52eb8cad4533f2f3919fa5",
+    "semantic_hash": "26e5a4ad3b52eb8cad4533f2f3919fa5"
+  },
+  "Hephaestus/apps/api/tests/test_registry.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6641297,
+    "ast_hash": "6262619fb7845052b87b220de01c03b5",
+    "semantic_hash": "6262619fb7845052b87b220de01c03b5"
+  },
+  "Hephaestus/apps/api/tests/test_retention.py": {
+    "mtime": 1794832352.551586,
+    "seen": 1794892256.6642368,
+    "ast_hash": "bb2be6b6bd3f8aa9d0e993aaa8a222bd",
+    "semantic_hash": "bb2be6b6bd3f8aa9d0e993aaa8a222bd"
+  },
+  "Hephaestus/apps/api/tests/test_route_security.py": {
+    "mtime": 1794913815.313656,
+    "seen": 1794913959.9665267,
+    "ast_hash": "0e66208b80233d29baabafff37c2f49f",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_seed_test_accounts.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6644816,
+    "ast_hash": "50e911ccc8cfd952298510197508a5bb",
+    "semantic_hash": "50e911ccc8cfd952298510197508a5bb"
+  },
+  "Hephaestus/apps/api/tests/test_sensitive_data.py": {
+    "mtime": 1794912629.320073,
+    "seen": 1794913959.9668128,
+    "ast_hash": "6398e397e754a581934f182df477891a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_sso.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.664697,
+    "ast_hash": "ba5a01163b18363cfc6f69b456090441",
+    "semantic_hash": "ba5a01163b18363cfc6f69b456090441"
+  },
+  "Hephaestus/apps/api/tests/test_store_import.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6648383,
+    "ast_hash": "3123e1ceb8c36c97820fca8b10da59c9",
+    "semantic_hash": "3123e1ceb8c36c97820fca8b10da59c9"
+  },
+  "Hephaestus/apps/api/tests/test_tasks.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6649914,
+    "ast_hash": "fea8973bcf5ed461d6e3bab96dfac93a",
+    "semantic_hash": "fea8973bcf5ed461d6e3bab96dfac93a"
+  },
+  "Hephaestus/apps/api/tests/test_teams.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6651068,
+    "ast_hash": "ff7f0ec4712793d7f32dd6a38c8c279b",
+    "semantic_hash": "ff7f0ec4712793d7f32dd6a38c8c279b"
+  },
+  "Hephaestus/apps/api/tests/test_unexpected_errors.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6652498,
+    "ast_hash": "f0783e8833c0898194ef8cce23d8a6b2",
+    "semantic_hash": "f0783e8833c0898194ef8cce23d8a6b2"
+  },
+  "Hephaestus/apps/api/tests/test_update_records.py": {
+    "mtime": 1794900875.5703275,
+    "seen": 1794908739.3986607,
+    "ast_hash": "e1697a7f8375e1a4aa858558cae9c7cb",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_utils.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.665881,
+    "ast_hash": "345448fd4ebe25d0880b1a59a2c5a4b1",
+    "semantic_hash": "345448fd4ebe25d0880b1a59a2c5a4b1"
+  },
+  "Hephaestus/apps/core/agentforge_core/__init__.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6660156,
+    "ast_hash": "b60c46a0ee37738375ec5cb5394b34cf",
+    "semantic_hash": "b60c46a0ee37738375ec5cb5394b34cf"
+  },
+  "Hephaestus/apps/core/agentforge_core/ai_blocks.py": {
+    "mtime": 1794907479.39298,
+    "seen": 1794908739.3990219,
+    "ast_hash": "0f26d9061cb57e7e530a22ffb8d32623",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/builtin_nodes.py": {
+    "mtime": 1794980721.9050527,
+    "seen": 1795064754.7404625,
+    "ast_hash": "569a7b685feae4257db44636a742c1b8",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/business_concepts.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6664445,
+    "ast_hash": "9f469e7dc6c54a646ecd7b59baf5b630",
+    "semantic_hash": "9f469e7dc6c54a646ecd7b59baf5b630"
+  },
+  "Hephaestus/apps/core/agentforge_core/compiler.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6665692,
+    "ast_hash": "136a0676176cd5dcc6c62e0816fd2636",
+    "semantic_hash": "136a0676176cd5dcc6c62e0816fd2636"
+  },
+  "Hephaestus/apps/core/agentforge_core/connector_catalog.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6666913,
+    "ast_hash": "9a04524b469a0cd512b28adff0aefef4",
+    "semantic_hash": "9a04524b469a0cd512b28adff0aefef4"
+  },
+  "Hephaestus/apps/core/agentforge_core/connector_catalog_google.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6668105,
+    "ast_hash": "79f38e26b0e436cdb1ab41a304a6899d",
+    "semantic_hash": "79f38e26b0e436cdb1ab41a304a6899d"
+  },
+  "Hephaestus/apps/core/agentforge_core/connector_catalog_more.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6669304,
+    "ast_hash": "32d69ec2752538bdb1a1d00dfa4967c9",
+    "semantic_hash": "32d69ec2752538bdb1a1d00dfa4967c9"
+  },
+  "Hephaestus/apps/core/agentforge_core/connectors.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6670475,
+    "ast_hash": "32472c56ea2c87e71bd62473f4d2a16b",
+    "semantic_hash": "32472c56ea2c87e71bd62473f4d2a16b"
+  },
+  "Hephaestus/apps/core/agentforge_core/consent.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6671665,
+    "ast_hash": "333c08843717407b377ced0c7063cfef",
+    "semantic_hash": "333c08843717407b377ced0c7063cfef"
+  },
+  "Hephaestus/apps/core/agentforge_core/data_blocks.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6673057,
+    "ast_hash": "f7e282e6046bd1cd26db519f28143318",
+    "semantic_hash": "f7e282e6046bd1cd26db519f28143318"
+  },
+  "Hephaestus/apps/core/agentforge_core/document_blocks.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6674736,
+    "ast_hash": "7f136b4534dfc078f3d333396603a38d",
+    "semantic_hash": "7f136b4534dfc078f3d333396603a38d"
+  },
+  "Hephaestus/apps/core/agentforge_core/expressions.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6675966,
+    "ast_hash": "2c75d6848d8f88ae29d147928031c354",
+    "semantic_hash": "2c75d6848d8f88ae29d147928031c354"
+  },
+  "Hephaestus/apps/core/agentforge_core/fhir.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.667713,
+    "ast_hash": "8da1a16e8a6c6919284ab0e89c1d391e",
+    "semantic_hash": "8da1a16e8a6c6919284ab0e89c1d391e"
+  },
+  "Hephaestus/apps/core/agentforge_core/masking.py": {
+    "mtime": 1794908975.341705,
+    "seen": 1794913959.9695828,
+    "ast_hash": "e1b02235cc3508272bb86a2ba4ef2c68",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/memory.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6682587,
+    "ast_hash": "a893ec2ee5229cac659a4bcf3077b117",
+    "semantic_hash": "a893ec2ee5229cac659a4bcf3077b117"
+  },
+  "Hephaestus/apps/core/agentforge_core/ontology.py": {
+    "mtime": 1794909625.4076922,
+    "seen": 1794913959.9697132,
+    "ast_hash": "246e8b0bcf3b70954cd95fa0a717b5a9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/registry.py": {
+    "mtime": 1794832352.567619,
+    "seen": 1794892256.6685767,
+    "ast_hash": "78d75895525106ed7d9becd83cbfee74",
+    "semantic_hash": "78d75895525106ed7d9becd83cbfee74"
+  },
+  "Hephaestus/apps/core/agentforge_core/role_templates.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6687605,
+    "ast_hash": "81cc134a317741576b5bc357fa6b920d",
+    "semantic_hash": "81cc134a317741576b5bc357fa6b920d"
+  },
+  "Hephaestus/apps/core/agentforge_core/runtime.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.668931,
+    "ast_hash": "55dfe17bb448bdfef72b3de6ade4c428",
+    "semantic_hash": "55dfe17bb448bdfef72b3de6ade4c428"
+  },
+  "Hephaestus/apps/core/agentforge_core/schedule_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6690514,
+    "ast_hash": "9c7ce64e03f8d0cff92bb8b8e8352002",
+    "semantic_hash": "9c7ce64e03f8d0cff92bb8b8e8352002"
+  },
+  "Hephaestus/apps/core/agentforge_core/summary_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.669189,
+    "ast_hash": "29a23dc313ee5d22ea227677ec1046a3",
+    "semantic_hash": "29a23dc313ee5d22ea227677ec1046a3"
+  },
+  "Hephaestus/apps/core/agentforge_core/timezones.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.669303,
+    "ast_hash": "f5c4cc3d32017a7f9b736290cb1ae2e8",
+    "semantic_hash": "f5c4cc3d32017a7f9b736290cb1ae2e8"
+  },
+  "Hephaestus/apps/core/pyproject.toml": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6694129,
+    "ast_hash": "8040100f1726102d52ede8a18e9d2865",
+    "semantic_hash": "8040100f1726102d52ede8a18e9d2865"
+  },
+  "Hephaestus/apps/core/tests/test_ai_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6695473,
+    "ast_hash": "c5f37c06a2dee16062291f665b1d1c79",
+    "semantic_hash": "c5f37c06a2dee16062291f665b1d1c79"
+  },
+  "Hephaestus/apps/core/tests/test_connectors.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6697388,
+    "ast_hash": "e9185026e1f580beb68a5d02e37d4fbe",
+    "semantic_hash": "e9185026e1f580beb68a5d02e37d4fbe"
+  },
+  "Hephaestus/apps/core/tests/test_consent.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.669856,
+    "ast_hash": "cd76f515139590bc686323231da8bb3a",
+    "semantic_hash": "cd76f515139590bc686323231da8bb3a"
+  },
+  "Hephaestus/apps/core/tests/test_core.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.669972,
+    "ast_hash": "89926181cfdce317fa9198ce92ce62d9",
+    "semantic_hash": "89926181cfdce317fa9198ce92ce62d9"
+  },
+  "Hephaestus/apps/core/tests/test_data_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6700838,
+    "ast_hash": "b7af2d5c3009eac91609329e5fca9ca3",
+    "semantic_hash": "b7af2d5c3009eac91609329e5fca9ca3"
+  },
+  "Hephaestus/apps/core/tests/test_document_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.670261,
+    "ast_hash": "e6ae24902ff174fc829be78abacd7482",
+    "semantic_hash": "e6ae24902ff174fc829be78abacd7482"
+  },
+  "Hephaestus/apps/core/tests/test_fhir.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6703784,
+    "ast_hash": "eff492cade403f50a8fc0d98f23fd3d5",
+    "semantic_hash": "eff492cade403f50a8fc0d98f23fd3d5"
+  },
+  "Hephaestus/apps/core/tests/test_masking.py": {
+    "mtime": 1794897751.5361576,
+    "seen": 1794899633.424562,
+    "ast_hash": "a08a24f2d8fcac17ab245bae3d91a339",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_ontology.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6706035,
+    "ast_hash": "42c2ffb86320fdef93a427cb588b163c",
+    "semantic_hash": "42c2ffb86320fdef93a427cb588b163c"
+  },
+  "Hephaestus/apps/core/tests/test_role_templates.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.670773,
+    "ast_hash": "af87f7d366e8640a37ae562695caf8dc",
+    "semantic_hash": "af87f7d366e8640a37ae562695caf8dc"
+  },
+  "Hephaestus/apps/core/tests/test_schedule_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6709254,
+    "ast_hash": "d0e5a9fd8b0fe88eec0d8f29219c7e70",
+    "semantic_hash": "d0e5a9fd8b0fe88eec0d8f29219c7e70"
+  },
+  "Hephaestus/apps/core/tests/test_summary_blocks.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6710367,
+    "ast_hash": "16ad6c46b3ebffb4190e52a9b0ae085b",
+    "semantic_hash": "16ad6c46b3ebffb4190e52a9b0ae085b"
+  },
+  "Hephaestus/apps/core/tests/test_timezones.py": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6711771,
+    "ast_hash": "30fd29f2f2855ff09e41cf024824d974",
+    "semantic_hash": "30fd29f2f2855ff09e41cf024824d974"
+  },
+  "Hephaestus/apps/web/app/a/[slug]/[page]/page.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6712933,
+    "ast_hash": "d7df5efa1003d6502546251385b66573",
+    "semantic_hash": "d7df5efa1003d6502546251385b66573"
+  },
+  "Hephaestus/apps/web/app/a/[slug]/page.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6714194,
+    "ast_hash": "fcf4ffc2a43ccf8e7eae14bcc30a8d91",
+    "semantic_hash": "fcf4ffc2a43ccf8e7eae14bcc30a8d91"
+  },
+  "Hephaestus/apps/web/app/account/layout.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6715362,
+    "ast_hash": "b2c8f114557ae8e2ca82ccddef1206d0",
+    "semantic_hash": "b2c8f114557ae8e2ca82ccddef1206d0"
+  },
+  "Hephaestus/apps/web/app/account/security/page.tsx": {
+    "mtime": 1794913525.617405,
+    "seen": 1794913959.9733808,
+    "ast_hash": "b8e70afab5a61e0d07f966af2fa6aa52",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/admin/layout.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6718123,
+    "ast_hash": "585b2103ee4c605e854d6ba901ff8b9e",
+    "semantic_hash": "585b2103ee4c605e854d6ba901ff8b9e"
+  },
+  "Hephaestus/apps/web/app/admin/members/page.tsx": {
+    "mtime": 1794985684.1546183,
+    "seen": 1795064754.748035,
+    "ast_hash": "a33092a939b7038501931e1f4d8894a9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/admin/products/page.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6720822,
+    "ast_hash": "2a62b37d70782bf7e76b761eb657a456",
+    "semantic_hash": "2a62b37d70782bf7e76b761eb657a456"
+  },
+  "Hephaestus/apps/web/app/admin/roles/page.tsx": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6721942,
+    "ast_hash": "007807eb0611b17cd32f7470c1fc4cfb",
+    "semantic_hash": "007807eb0611b17cd32f7470c1fc4cfb"
+  },
+  "Hephaestus/apps/web/app/api/chat/data-context.ts": {
+    "mtime": 1794832352.583513,
+    "seen": 1794892256.6723258,
+    "ast_hash": "505b75bedd4df645a6c65490d13ca554",
+    "semantic_hash": "505b75bedd4df645a6c65490d13ca554"
+  },
+  "Hephaestus/apps/web/app/api/chat/hephaestus-knowledge.ts": {
+    "mtime": 1794911105.8730292,
+    "seen": 1794913959.9740405,
+    "ast_hash": "4cdf4bfff500439cb324ea1dcc7201a6",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/api/chat/provider.ts": {
+    "mtime": 1794912945.2810686,
+    "seen": 1794913959.9742591,
+    "ast_hash": "b1eaef1396492d7167236ac26a26772b",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/api/chat/route.ts": {
+    "mtime": 1794912951.1677308,
+    "seen": 1794913959.9742622,
+    "ast_hash": "31ef50e88e9b45d0bbcf831207fdbcfd",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/approvals/[id]/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6728244,
+    "ast_hash": "801840965c83f9e7d875343f7feae745",
+    "semantic_hash": "801840965c83f9e7d875343f7feae745"
+  },
+  "Hephaestus/apps/web/app/apps/[id]/edit/page.tsx": {
+    "mtime": 1794979273.0254655,
+    "seen": 1795064754.749121,
+    "ast_hash": "c066d1291d0f400590123ec1e533ffaf",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/apps/page.tsx": {
+    "mtime": 1794979291.1302984,
+    "seen": 1795064754.7491233,
+    "ast_hash": "1b6456b387171157a0d291266c4f1e72",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/credentials/page.tsx": {
+    "mtime": 1794980803.5848646,
+    "seen": 1795064754.749125,
+    "ast_hash": "171186e9d2d27be6bd71ab372676ae9a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/data/dictionary-editor.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6733644,
+    "ast_hash": "36b31c7d66e9bec92eb7a95492cdfc66",
+    "semantic_hash": "36b31c7d66e9bec92eb7a95492cdfc66"
+  },
+  "Hephaestus/apps/web/app/data/page.tsx": {
+    "mtime": 1794912823.565511,
+    "seen": 1794913959.9748492,
+    "ast_hash": "7343ebd03a285c99781b8df2b49bc1e7",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/auto-layout.ts": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.673631,
+    "ast_hash": "f24d124615c54a278a311e1c359d5cb3",
+    "semantic_hash": "f24d124615c54a278a311e1c359d5cb3"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/data-source-select.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6737485,
+    "ast_hash": "1f09e1b76685bba04df22680d9122719",
+    "semantic_hash": "1f09e1b76685bba04df22680d9122719"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/graph-editor.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6738598,
+    "ast_hash": "8435a21edce8984ee9ac8ea65fe4b1fd",
+    "semantic_hash": "8435a21edce8984ee9ac8ea65fe4b1fd"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/hephaestus-api.ts": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6739702,
+    "ast_hash": "e9dc451ea1b6ed4dc2d9fdc373364f41",
+    "semantic_hash": "e9dc451ea1b6ed4dc2d9fdc373364f41"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/hephaestus-chat.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6740983,
+    "ast_hash": "d45b122419943cc3d3a9b5b8a24e1ed0",
+    "semantic_hash": "d45b122419943cc3d3a9b5b8a24e1ed0"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/integration-tool-picker.tsx": {
+    "mtime": 1794980842.612273,
+    "seen": 1795064754.750568,
+    "ast_hash": "003b5bb46bec97b38b39d5c11122756e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/node-form.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6743243,
+    "ast_hash": "3b9d7edb78b225087f305b59488539e0",
+    "semantic_hash": "3b9d7edb78b225087f305b59488539e0"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6744325,
+    "ast_hash": "16a09c48d42d9f3878a69a32afde55d1",
+    "semantic_hash": "16a09c48d42d9f3878a69a32afde55d1"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/run-dialog.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6745586,
+    "ast_hash": "a860064baff83db41a16e2c6c4b14a25",
+    "semantic_hash": "a860064baff83db41a16e2c6c4b14a25"
+  },
+  "Hephaestus/apps/web/app/editor/[gid]/run-result.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.674669,
+    "ast_hash": "1ea5305476d6d51e3908cccf1cd2eb40",
+    "semantic_hash": "1ea5305476d6d51e3908cccf1cd2eb40"
+  },
+  "Hephaestus/apps/web/app/files/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6748881,
+    "ast_hash": "685097527115900b653c6a9a75c1f44f",
+    "semantic_hash": "685097527115900b653c6a9a75c1f44f"
+  },
+  "Hephaestus/apps/web/app/forgot-password/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6750069,
+    "ast_hash": "d83fa1d7ea11fe5fb5526d8e8dc7a9d2",
+    "semantic_hash": "d83fa1d7ea11fe5fb5526d8e8dc7a9d2"
+  },
+  "Hephaestus/apps/web/app/graphs/[gid]/runs/[rid]/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6751227,
+    "ast_hash": "516b89ba530db91e6b96ef5ff1230d64",
+    "semantic_hash": "516b89ba530db91e6b96ef5ff1230d64"
+  },
+  "Hephaestus/apps/web/app/graphs/[gid]/runs/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6752543,
+    "ast_hash": "cf2b4deab82a34b6beeb9b9f3d8a6a6e",
+    "semantic_hash": "cf2b4deab82a34b6beeb9b9f3d8a6a6e"
+  },
+  "Hephaestus/apps/web/app/graphs/[gid]/runs/status-badge.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6753683,
+    "ast_hash": "234987802361fca26b9a3e1acc402c39",
+    "semantic_hash": "234987802361fca26b9a3e1acc402c39"
+  },
+  "Hephaestus/apps/web/app/graphs/[gid]/triggers/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.675484,
+    "ast_hash": "0ec710cefd3f2fb659636caa55caaed3",
+    "semantic_hash": "0ec710cefd3f2fb659636caa55caaed3"
+  },
+  "Hephaestus/apps/web/app/integrations/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.675599,
+    "ast_hash": "4450d182351d4ed6e369f45e7d4f23a2",
+    "semantic_hash": "4450d182351d4ed6e369f45e7d4f23a2"
+  },
+  "Hephaestus/apps/web/app/invite/page.tsx": {
+    "mtime": 1794832352.5995722,
+    "seen": 1794892256.6757133,
+    "ast_hash": "fb88aba4a3360dbc3df2d290b4bf343d",
+    "semantic_hash": "fb88aba4a3360dbc3df2d290b4bf343d"
+  },
+  "Hephaestus/apps/web/app/knowledge/[id]/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6758287,
+    "ast_hash": "7efef81ff45a87213a82f37ed2dfa329",
+    "semantic_hash": "7efef81ff45a87213a82f37ed2dfa329"
+  },
+  "Hephaestus/apps/web/app/knowledge/[id]/settings.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6759434,
+    "ast_hash": "a201224a003dfb9b0ade8c437f6604ee",
+    "semantic_hash": "a201224a003dfb9b0ade8c437f6604ee"
+  },
+  "Hephaestus/apps/web/app/knowledge/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6760535,
+    "ast_hash": "7bf7770744c35e703dd687e4d49523d3",
+    "semantic_hash": "7bf7770744c35e703dd687e4d49523d3"
+  },
+  "Hephaestus/apps/web/app/layout.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6761644,
+    "ast_hash": "997e0be01541bc17d2b957e144e58a25",
+    "semantic_hash": "997e0be01541bc17d2b957e144e58a25"
+  },
+  "Hephaestus/apps/web/app/login/page.tsx": {
+    "mtime": 1794913480.8577342,
+    "seen": 1794913959.978166,
+    "ast_hash": "aef094f7248bc8edd5d54d8871b329af",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/login/sso-login-form.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6765912,
+    "ast_hash": "69add421bfad77150df66b8ba54579da",
+    "semantic_hash": "69add421bfad77150df66b8ba54579da"
+  },
+  "Hephaestus/apps/web/app/module-gate.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.676838,
+    "ast_hash": "5a170c025778228efcf93ef19f33bbe6",
+    "semantic_hash": "5a170c025778228efcf93ef19f33bbe6"
+  },
+  "Hephaestus/apps/web/app/new-graph-form.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6770995,
+    "ast_hash": "db9bcc12edb646dadb13b9b962004125",
+    "semantic_hash": "db9bcc12edb646dadb13b9b962004125"
+  },
+  "Hephaestus/apps/web/app/ontology/page.tsx": {
+    "mtime": 1794909958.7919664,
+    "seen": 1794913959.9785903,
+    "ast_hash": "434e3829d6f112c0ec7259453a71e394",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/operate/audit/page.tsx": {
+    "mtime": 1794914318.7725952,
+    "seen": 1794978249.6934614,
+    "ast_hash": "f6afbf2cc710320a58cd26a49effb1bc",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/app/operate/fleet/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6777897,
+    "ast_hash": "a00ad676630b7d6e484187e47c334ad8",
+    "semantic_hash": "a00ad676630b7d6e484187e47c334ad8"
+  },
+  "Hephaestus/apps/web/app/operate/layout.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6779792,
+    "ast_hash": "afe9f62d3e85a104df7195c0df4521ea",
+    "semantic_hash": "afe9f62d3e85a104df7195c0df4521ea"
+  },
+  "Hephaestus/apps/web/app/operate/policies/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6781244,
+    "ast_hash": "cf182a0a82ccab0973bb84c25858d490",
+    "semantic_hash": "cf182a0a82ccab0973bb84c25858d490"
+  },
+  "Hephaestus/apps/web/app/operate/registry/[gid]/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6782765,
+    "ast_hash": "a0bccd61d0dfe3a7094489c87df4a82a",
+    "semantic_hash": "a0bccd61d0dfe3a7094489c87df4a82a"
+  },
+  "Hephaestus/apps/web/app/operate/registry/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6784022,
+    "ast_hash": "abd39b538bf2f4a3dcf1d53cc1587b17",
+    "semantic_hash": "abd39b538bf2f4a3dcf1d53cc1587b17"
+  },
+  "Hephaestus/apps/web/app/operate/runs/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.678514,
+    "ast_hash": "c3adc3c7abbf9c29e6a444577e4d107c",
+    "semantic_hash": "c3adc3c7abbf9c29e6a444577e4d107c"
+  },
+  "Hephaestus/apps/web/app/operate/usage/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.678626,
+    "ast_hash": "c677779edddd88b97c3a8bf82cc6f1d2",
+    "semantic_hash": "c677779edddd88b97c3a8bf82cc6f1d2"
+  },
+  "Hephaestus/apps/web/app/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6787367,
+    "ast_hash": "b6e57015ca624b1258c4b7c923f7d9f7",
+    "semantic_hash": "b6e57015ca624b1258c4b7c923f7d9f7"
+  },
+  "Hephaestus/apps/web/app/reset-password/layout.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6788447,
+    "ast_hash": "dce71df6fdddc974dd44d4bc83244f6b",
+    "semantic_hash": "dce71df6fdddc974dd44d4bc83244f6b"
+  },
+  "Hephaestus/apps/web/app/reset-password/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6789858,
+    "ast_hash": "0dea9de4fb45f18f072545d936bc129b",
+    "semantic_hash": "0dea9de4fb45f18f072545d936bc129b"
+  },
+  "Hephaestus/apps/web/app/role-help-box.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.679096,
+    "ast_hash": "6d97d8dec337db6568a67c18fa1f7dcc",
+    "semantic_hash": "6d97d8dec337db6568a67c18fa1f7dcc"
+  },
+  "Hephaestus/apps/web/app/run-view.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6792035,
+    "ast_hash": "29de7f0429695e3861b0d264f4b85a15",
+    "semantic_hash": "29de7f0429695e3861b0d264f4b85a15"
+  },
+  "Hephaestus/apps/web/app/tasks/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.679345,
+    "ast_hash": "9b7f9b7a754710551f1d66ad412c8ea9",
+    "semantic_hash": "9b7f9b7a754710551f1d66ad412c8ea9"
+  },
+  "Hephaestus/apps/web/app/use/[gid]/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6794739,
+    "ast_hash": "825ed5f88701a7999e9d2ad9962b2e7d",
+    "semantic_hash": "825ed5f88701a7999e9d2ad9962b2e7d"
+  },
+  "Hephaestus/apps/web/app/verify-email/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.679577,
+    "ast_hash": "d506c8afdccd1bfcc7bbdde1a80550ff",
+    "semantic_hash": "d506c8afdccd1bfcc7bbdde1a80550ff"
+  },
+  "Hephaestus/apps/web/app/welcome/content.ts": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6796803,
+    "ast_hash": "571f7dd583812f56a929973ae531719e",
+    "semantic_hash": "571f7dd583812f56a929973ae531719e"
+  },
+  "Hephaestus/apps/web/app/welcome/page.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6797807,
+    "ast_hash": "404f3ab4444ac8f4db7e07093665901c",
+    "semantic_hash": "404f3ab4444ac8f4db7e07093665901c"
+  },
+  "Hephaestus/apps/web/app/welcome/run-log.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.679895,
+    "ast_hash": "7868fb0e4cee0455208c992e4740f30d",
+    "semantic_hash": "7868fb0e4cee0455208c992e4740f30d"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/body-scroll.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.679996,
+    "ast_hash": "dc77b20c393c4bc3bec216649df396c1",
+    "semantic_hash": "dc77b20c393c4bc3bec216649df396c1"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/hero.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6801007,
+    "ast_hash": "b6caf6da0e36e2b755cce99278514e99",
+    "semantic_hash": "b6caf6da0e36e2b755cce99278514e99"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/hosting.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6802313,
+    "ast_hash": "37c48c25a5eb9ded31b68a87cecb2bbd",
+    "semantic_hash": "37c48c25a5eb9ded31b68a87cecb2bbd"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/how-it-works.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6803455,
+    "ast_hash": "7a2ad3943613dcf40ffa5d7a5acd7b0a",
+    "semantic_hash": "7a2ad3943613dcf40ffa5d7a5acd7b0a"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/industries.tsx": {
+    "mtime": 1794832352.615417,
+    "seen": 1794892256.6804469,
+    "ast_hash": "2c9a008a50036f380cc07324460e5809",
+    "semantic_hash": "2c9a008a50036f380cc07324460e5809"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/industry-strip.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6805453,
+    "ast_hash": "4542606504b222a8a217251852db7bf6",
+    "semantic_hash": "4542606504b222a8a217251852db7bf6"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/nav.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6806452,
+    "ast_hash": "316b97d3af9dfaf4df845172b33d2b33",
+    "semantic_hash": "316b97d3af9dfaf4df845172b33d2b33"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/products.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6808944,
+    "ast_hash": "6dd949d01b2c27daba29c77931bc5114",
+    "semantic_hash": "6dd949d01b2c27daba29c77931bc5114"
+  },
+  "Hephaestus/apps/web/app/welcome/sections/trust.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.68114,
+    "ast_hash": "fa4910c13b1cfc215a4be9a762f05927",
+    "semantic_hash": "fa4910c13b1cfc215a4be9a762f05927"
+  },
+  "Hephaestus/apps/web/components/app-blocks/agent-blocks.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6813655,
+    "ast_hash": "6a5d8508eeac16d858467267b0cc18e4",
+    "semantic_hash": "6a5d8508eeac16d858467267b0cc18e4"
+  },
+  "Hephaestus/apps/web/components/app-blocks/block-renderer.tsx": {
+    "mtime": 1794979230.0902812,
+    "seen": 1795064754.7595227,
+    "ast_hash": "1bd48d93ec9c1074710d3d83a06d2115",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/components/app-blocks/chart.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6816893,
+    "ast_hash": "4b181e2a7b272fbf1f2326d8005d2c1d",
+    "semantic_hash": "4b181e2a7b272fbf1f2326d8005d2c1d"
+  },
+  "Hephaestus/apps/web/components/app-blocks/object-blocks.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6817908,
+    "ast_hash": "4776ab9c5ff53fef65d674ca2a53f673",
+    "semantic_hash": "4776ab9c5ff53fef65d674ca2a53f673"
+  },
+  "Hephaestus/apps/web/components/app-blocks/query-editor.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6818974,
+    "ast_hash": "1ce30284442625a97cdfc44a3aa15994",
+    "semantic_hash": "1ce30284442625a97cdfc44a3aa15994"
+  },
+  "Hephaestus/apps/web/components/app-blocks/schema-form.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6820073,
+    "ast_hash": "7654627a3a7d8193efe14d956242cb72",
+    "semantic_hash": "7654627a3a7d8193efe14d956242cb72"
+  },
+  "Hephaestus/apps/web/components/app-builder/compare.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6821198,
+    "ast_hash": "320ec8c9ddc27a3ff5c250f18d2e0106",
+    "semantic_hash": "320ec8c9ddc27a3ff5c250f18d2e0106"
+  },
+  "Hephaestus/apps/web/components/app-builder/theme-panel.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6822572,
+    "ast_hash": "493ffe74ddd81c6428b212161c89d090",
+    "semantic_hash": "493ffe74ddd81c6428b212161c89d090"
+  },
+  "Hephaestus/apps/web/components/app-shell.tsx": {
+    "mtime": 1794985684.1546183,
+    "seen": 1795064754.7602038,
+    "ast_hash": "05e1d502eeb0758eefe09c686013309c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/components/auth-art.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6824834,
+    "ast_hash": "0caff61ec4f4bc23751c9622c6260a87",
+    "semantic_hash": "0caff61ec4f4bc23751c9622c6260a87"
+  },
+  "Hephaestus/apps/web/components/auth-shell.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6826117,
+    "ast_hash": "99b3bbf7012a84b70ac6f2764a8bcd05",
+    "semantic_hash": "99b3bbf7012a84b70ac6f2764a8bcd05"
+  },
+  "Hephaestus/apps/web/components/feedback.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6827235,
+    "ast_hash": "4d9d0af72e9f6c3a78b795346fc3dced",
+    "semantic_hash": "4d9d0af72e9f6c3a78b795346fc3dced"
+  },
+  "Hephaestus/apps/web/components/ontology/explore.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6828523,
+    "ast_hash": "7d864e41f3ea43ffeccc3ed572edc2b7",
+    "semantic_hash": "7d864e41f3ea43ffeccc3ed572edc2b7"
+  },
+  "Hephaestus/apps/web/components/ripple.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6829772,
+    "ast_hash": "37ed7d63aec407ee47fc452dce28048c",
+    "semantic_hash": "37ed7d63aec407ee47fc452dce28048c"
+  },
+  "Hephaestus/apps/web/components/section-frame.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.683109,
+    "ast_hash": "1f14c15d7664a7be211083f9da838174",
+    "semantic_hash": "1f14c15d7664a7be211083f9da838174"
+  },
+  "Hephaestus/apps/web/components/share-dialog.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6832762,
+    "ast_hash": "68ef9f726377583a7e5c98fe8f75f88c",
+    "semantic_hash": "68ef9f726377583a7e5c98fe8f75f88c"
+  },
+  "Hephaestus/apps/web/components/status-chip.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6834059,
+    "ast_hash": "39fd2afb8ea1f52988250222d7da47f8",
+    "semantic_hash": "39fd2afb8ea1f52988250222d7da47f8"
+  },
+  "Hephaestus/apps/web/components/text-field.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.683512,
+    "ast_hash": "b88e558fb9cbef29cfb9bf42cc5b2ea1",
+    "semantic_hash": "b88e558fb9cbef29cfb9bf42cc5b2ea1"
+  },
+  "Hephaestus/apps/web/components/theme-toggle.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6836386,
+    "ast_hash": "8b8db39429cf1b09b9516cf34ccd1f0f",
+    "semantic_hash": "8b8db39429cf1b09b9516cf34ccd1f0f"
+  },
+  "Hephaestus/apps/web/e2e/cross-browser.cjs": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6837394,
+    "ast_hash": "0456af7b3f232be722918f2a071e1a4e",
+    "semantic_hash": "0456af7b3f232be722918f2a071e1a4e"
+  },
+  "Hephaestus/apps/web/lib/api.ts": {
+    "mtime": 1794985684.153601,
+    "seen": 1795064754.7623107,
+    "ast_hash": "a4734d58cf11cb50585512f86fd22eea",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/lib/app-theme.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6839526,
+    "ast_hash": "534f07521dcad82727d62836304931d4",
+    "semantic_hash": "534f07521dcad82727d62836304931d4"
+  },
+  "Hephaestus/apps/web/lib/format.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6840856,
+    "ast_hash": "9091cc25c62b43e07e4cbae2b3843305",
+    "semantic_hash": "9091cc25c62b43e07e4cbae2b3843305"
+  },
+  "Hephaestus/apps/web/lib/help.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6842332,
+    "ast_hash": "713defdd49c8b6c6867d34cb4f93940e",
+    "semantic_hash": "713defdd49c8b6c6867d34cb4f93940e"
+  },
+  "Hephaestus/apps/web/lib/modules.tsx": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.684334,
+    "ast_hash": "0ca46c01af98e09919c242001f821b55",
+    "semantic_hash": "0ca46c01af98e09919c242001f821b55"
+  },
+  "Hephaestus/apps/web/lib/page-help.ts": {
+    "mtime": 1794980796.955847,
+    "seen": 1795064754.762772,
+    "ast_hash": "a91b6f7302824eecfd80937f9f5f3221",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/lib/permissions.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.684566,
+    "ast_hash": "98da6020104f68022addd8878d3d2fed",
+    "semantic_hash": "98da6020104f68022addd8878d3d2fed"
+  },
+  "Hephaestus/apps/web/lib/rate-limiter.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.684695,
+    "ast_hash": "27d40e2f70b2e0c61e3f578ba4c5c07d",
+    "semantic_hash": "27d40e2f70b2e0c61e3f578ba4c5c07d"
+  },
+  "Hephaestus/apps/web/lib/redirect.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.6847982,
+    "ast_hash": "ef734b4559f07f04aca86df3aed880fc",
+    "semantic_hash": "ef734b4559f07f04aca86df3aed880fc"
+  },
+  "Hephaestus/apps/web/lib/roles.ts": {
+    "mtime": 1794832352.6311843,
+    "seen": 1794892256.684895,
+    "ast_hash": "2b0b5a8f479102d9f3d95f413a0cc5c3",
+    "semantic_hash": "2b0b5a8f479102d9f3d95f413a0cc5c3"
+  },
+  "Hephaestus/apps/web/lib/session.tsx": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6849906,
+    "ast_hash": "5324951813b49b779d730c5b9a33d938",
+    "semantic_hash": "5324951813b49b779d730c5b9a33d938"
+  },
+  "Hephaestus/apps/web/lib/sse.ts": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6852374,
+    "ast_hash": "b51074cf618166055021d85539d7e911",
+    "semantic_hash": "b51074cf618166055021d85539d7e911"
+  },
+  "Hephaestus/apps/web/lib/theme-script.ts": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.685488,
+    "ast_hash": "857d9c5e8651c7bb54ba44208459ae02",
+    "semantic_hash": "857d9c5e8651c7bb54ba44208459ae02"
+  },
+  "Hephaestus/apps/web/lib/theme.ts": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6857429,
+    "ast_hash": "a9e27a8c979b50e96d4afc2ecb959773",
+    "semantic_hash": "a9e27a8c979b50e96d4afc2ecb959773"
+  },
+  "Hephaestus/apps/web/next-env.d.ts": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6859698,
+    "ast_hash": "90426577ad8f38459f3e566411c85589",
+    "semantic_hash": "90426577ad8f38459f3e566411c85589"
+  },
+  "Hephaestus/apps/web/next.config.mjs": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6861653,
+    "ast_hash": "490c412446d04b873c76363459ad6b5d",
+    "semantic_hash": "490c412446d04b873c76363459ad6b5d"
+  },
+  "Hephaestus/apps/web/package.json": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6863465,
+    "ast_hash": "3cc90555aa0eb23204577d1bb9c6a344",
+    "semantic_hash": "3cc90555aa0eb23204577d1bb9c6a344"
+  },
+  "Hephaestus/apps/web/tsconfig.json": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6864836,
+    "ast_hash": "ead46a681ef96be6105f13d562e642e9",
+    "semantic_hash": "ead46a681ef96be6105f13d562e642e9"
+  },
+  "Hephaestus/apps/worker/activities.py": {
+    "mtime": 1794980735.9947069,
+    "seen": 1795064754.7642999,
+    "ast_hash": "9643e629e81a6b54743f06b770f989fc",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/api_client.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6866887,
+    "ast_hash": "5b651199f2cdacded5d0eb1d2b471ffc",
+    "semantic_hash": "5b651199f2cdacded5d0eb1d2b471ffc"
+  },
+  "Hephaestus/apps/worker/documents.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6867857,
+    "ast_hash": "a189a676ceaa70bd07fcbb334e9a9fa0",
+    "semantic_hash": "a189a676ceaa70bd07fcbb334e9a9fa0"
+  },
+  "Hephaestus/apps/worker/fhir_client.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6869228,
+    "ast_hash": "82148b8f0bb9bd81e162e942fc01a7a2",
+    "semantic_hash": "82148b8f0bb9bd81e162e942fc01a7a2"
+  },
+  "Hephaestus/apps/worker/main.py": {
+    "mtime": 1794980757.7900345,
+    "seen": 1795064754.7646518,
+    "ast_hash": "944fd56eb6382363b3144af6c4645b4d",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/pyproject.toml": {
+    "mtime": 1794980220.6436093,
+    "seen": 1795064754.7646568,
+    "ast_hash": "c304ae41ec9f5deb5002ceb586ff9889",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/ssrf.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.687259,
+    "ast_hash": "2299a90bde03e413b194f02bdccdc801",
+    "semantic_hash": "2299a90bde03e413b194f02bdccdc801"
+  },
+  "Hephaestus/apps/worker/templating.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6873546,
+    "ast_hash": "a627254550773a1fa3506c088fddc9cb",
+    "semantic_hash": "a627254550773a1fa3506c088fddc9cb"
+  },
+  "Hephaestus/apps/worker/tests/conftest.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6874502,
+    "ast_hash": "39352abc3bdfd65d25d514db8bfcd34d",
+    "semantic_hash": "39352abc3bdfd65d25d514db8bfcd34d"
+  },
+  "Hephaestus/apps/worker/tests/test_agent_node.py": {
+    "mtime": 1794980450.0650303,
+    "seen": 1795064754.7650974,
+    "ast_hash": "0fb0db38315b7b1a6d6131900d23e20b",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/tests/test_classify_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6876616,
+    "ast_hash": "b39bfb0ed691061abc5422e507ba5eb2",
+    "semantic_hash": "b39bfb0ed691061abc5422e507ba5eb2"
+  },
+  "Hephaestus/apps/worker/tests/test_connectors.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6877592,
+    "ast_hash": "aacff7cf95ac08274502af7d71b2190b",
+    "semantic_hash": "aacff7cf95ac08274502af7d71b2190b"
+  },
+  "Hephaestus/apps/worker/tests/test_consent_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6878817,
+    "ast_hash": "6a7ee78b4856a690c692f9435641139f",
+    "semantic_hash": "6a7ee78b4856a690c692f9435641139f"
+  },
+  "Hephaestus/apps/worker/tests/test_create_task_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.688011,
+    "ast_hash": "ead687ed64b753a1fdae8246d886803f",
+    "semantic_hash": "ead687ed64b753a1fdae8246d886803f"
+  },
+  "Hephaestus/apps/worker/tests/test_data_blocks_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6881146,
+    "ast_hash": "247a56aab44931033eb24f25250606f6",
+    "semantic_hash": "247a56aab44931033eb24f25250606f6"
+  },
+  "Hephaestus/apps/worker/tests/test_draft_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.688213,
+    "ast_hash": "1eedb6e8ac4ca6181042a3ec0e114ce3",
+    "semantic_hash": "1eedb6e8ac4ca6181042a3ec0e114ce3"
+  },
+  "Hephaestus/apps/worker/tests/test_env_files.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.688309,
+    "ast_hash": "f1ca1905a6337ba970af9e33187bfa02",
+    "semantic_hash": "f1ca1905a6337ba970af9e33187bfa02"
+  },
+  "Hephaestus/apps/worker/tests/test_events.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6884055,
+    "ast_hash": "c6ddac5cf9b2b09831464044456b2f1d",
+    "semantic_hash": "c6ddac5cf9b2b09831464044456b2f1d"
+  },
+  "Hephaestus/apps/worker/tests/test_fhir_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6885378,
+    "ast_hash": "3b4728b95b55c9dfae737f98fad42dad",
+    "semantic_hash": "3b4728b95b55c9dfae737f98fad42dad"
+  },
+  "Hephaestus/apps/worker/tests/test_fhir_private_hosts.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6886566,
+    "ast_hash": "2f44244b3e0e6a33592d2c49f3bd520a",
+    "semantic_hash": "2f44244b3e0e6a33592d2c49f3bd520a"
+  },
+  "Hephaestus/apps/worker/tests/test_files_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.688791,
+    "ast_hash": "d292587f11c89d0512a71ee1d0a57ea5",
+    "semantic_hash": "d292587f11c89d0512a71ee1d0a57ea5"
+  },
+  "Hephaestus/apps/worker/tests/test_knowledge_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6889129,
+    "ast_hash": "547ce8cfe73f331954b869e96103accc",
+    "semantic_hash": "547ce8cfe73f331954b869e96103accc"
+  },
+  "Hephaestus/apps/worker/tests/test_llm_base_url.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6890476,
+    "ast_hash": "7db9696096c738349cc04130bbb0b9aa",
+    "semantic_hash": "7db9696096c738349cc04130bbb0b9aa"
+  },
+  "Hephaestus/apps/worker/tests/test_llm_node.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6891499,
+    "ast_hash": "b1d574dccd852d05b91000851a4c1012",
+    "semantic_hash": "b1d574dccd852d05b91000851a4c1012"
+  },
+  "Hephaestus/apps/worker/tests/test_memory.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.6892538,
+    "ast_hash": "282ca9285f48362895517d4d7c985597",
+    "semantic_hash": "282ca9285f48362895517d4d7c985597"
+  },
+  "Hephaestus/apps/worker/tests/test_model_fallback.py": {
+    "mtime": 1794832352.646878,
+    "seen": 1794892256.689355,
+    "ast_hash": "042e9f3a532e25774ad004c15e805ca6",
+    "semantic_hash": "042e9f3a532e25774ad004c15e805ca6"
+  },
+  "Hephaestus/apps/worker/tests/test_multi_agent.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6894577,
+    "ast_hash": "d801063e8b60f4832a706161ede77ea6",
+    "semantic_hash": "d801063e8b60f4832a706161ede77ea6"
+  },
+  "Hephaestus/apps/worker/tests/test_objects_node.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6895752,
+    "ast_hash": "7d53079e05295ac0b498c1e28d77207d",
+    "semantic_hash": "7d53079e05295ac0b498c1e28d77207d"
+  },
+  "Hephaestus/apps/worker/tests/test_quota_worker.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6896756,
+    "ast_hash": "76742f428c45b0a7722dc7b94fa87339",
+    "semantic_hash": "76742f428c45b0a7722dc7b94fa87339"
+  },
+  "Hephaestus/apps/worker/tests/test_read_document_node.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.689818,
+    "ast_hash": "135a635bca21f11d1612a6eadc5b17bf",
+    "semantic_hash": "135a635bca21f11d1612a6eadc5b17bf"
+  },
+  "Hephaestus/apps/worker/tests/test_schedule_node.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.689938,
+    "ast_hash": "6921850825fe228d467d5dae1f02a2c6",
+    "semantic_hash": "6921850825fe228d467d5dae1f02a2c6"
+  },
+  "Hephaestus/apps/worker/tests/test_summarise_node.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.690043,
+    "ast_hash": "50810ad3a9c75d294b16ee6d34cf9913",
+    "semantic_hash": "50810ad3a9c75d294b16ee6d34cf9913"
+  },
+  "Hephaestus/apps/worker/tests/test_update_records_node.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.690144,
+    "ast_hash": "6ff06af0d0c010df9eb58ca3040298ea",
+    "semantic_hash": "6ff06af0d0c010df9eb58ca3040298ea"
+  },
+  "Hephaestus/apps/worker/tests/test_workflow.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6902492,
+    "ast_hash": "a3b2dc5de0e573e13d9ae0f6e67ec249",
+    "semantic_hash": "a3b2dc5de0e573e13d9ae0f6e67ec249"
+  },
+  "Hephaestus/apps/worker/workflow.py": {
+    "mtime": 1794980757.7900345,
+    "seen": 1795064754.7690966,
+    "ast_hash": "a246a8589b18bb85ca8c862bb7612aa9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/__init__.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6904676,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/demo/fhir_sim/__init__.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6905725,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/demo/fhir_sim/app.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.690702,
+    "ast_hash": "2f64066f654a05f66156fef49013bdc0",
+    "semantic_hash": "2f64066f654a05f66156fef49013bdc0"
+  },
+  "Hephaestus/demo/llm_stub/__init__.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6908143,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/demo/llm_stub/app.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6909556,
+    "ast_hash": "84ed211939e1fd6a925203f83b154575",
+    "semantic_hash": "84ed211939e1fd6a925203f83b154575"
+  },
+  "Hephaestus/demo/llm_stub/script.json": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.691059,
+    "ast_hash": "35d0e0b801444bb1f4c2115720f8e4f6",
+    "semantic_hash": "35d0e0b801444bb1f4c2115720f8e4f6",
+    "ast_empty": true
+  },
+  "Hephaestus/demo/medical_office/__init__.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.691062,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/demo/medical_office/agents.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6912017,
+    "ast_hash": "bdbc5cf0587c1d3ff1aa226a40439fd9",
+    "semantic_hash": "bdbc5cf0587c1d3ff1aa226a40439fd9"
+  },
+  "Hephaestus/demo/medical_office/app_definition.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6913466,
+    "ast_hash": "a4214d6dd25a0e18a8614723f5a9604b",
+    "semantic_hash": "a4214d6dd25a0e18a8614723f5a9604b"
+  },
+  "Hephaestus/demo/medical_office/client.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6914537,
+    "ast_hash": "8948c0478d44686d9520d4a7e91784b6",
+    "semantic_hash": "8948c0478d44686d9520d4a7e91784b6"
+  },
+  "Hephaestus/demo/medical_office/data.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6915534,
+    "ast_hash": "b73663f3a8d5226be73c01d976a0b645",
+    "semantic_hash": "b73663f3a8d5226be73c01d976a0b645"
+  },
+  "Hephaestus/demo/medical_office/ontology.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6916506,
+    "ast_hash": "b285b44ef936c398766e451af9abbd81",
+    "semantic_hash": "b285b44ef936c398766e451af9abbd81"
+  },
+  "Hephaestus/demo/medical_office/reset.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6918068,
+    "ast_hash": "00f147cd76f1935c1ef538d44a694222",
+    "semantic_hash": "00f147cd76f1935c1ef538d44a694222"
+  },
+  "Hephaestus/demo/medical_office/setup.py": {
+    "mtime": 1794832352.662688,
+    "seen": 1794892256.6919148,
+    "ast_hash": "7eb6e2cc2ff7cc99562ab0cf0651920f",
+    "semantic_hash": "7eb6e2cc2ff7cc99562ab0cf0651920f"
+  },
+  "Hephaestus/demo/rehearse.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6920552,
+    "ast_hash": "a400a7e52c2bbbdb94905bae4c6ef770",
+    "semantic_hash": "a400a7e52c2bbbdb94905bae4c6ef770"
+  },
+  "Hephaestus/demo/tests/api_env.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6921628,
+    "ast_hash": "081f4a2d3558548cc8d4bd337f20f93d",
+    "semantic_hash": "081f4a2d3558548cc8d4bd337f20f93d"
+  },
+  "Hephaestus/demo/tests/conftest.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6923275,
+    "ast_hash": "4d8fceba8523d5a6e0a7858b9c53aab2",
+    "semantic_hash": "4d8fceba8523d5a6e0a7858b9c53aab2"
+  },
+  "Hephaestus/demo/tests/run_env.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.692435,
+    "ast_hash": "1b7cbd499c7b1a132712192413f168f2",
+    "semantic_hash": "1b7cbd499c7b1a132712192413f168f2"
+  },
+  "Hephaestus/demo/tests/test_agents_layer1.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6925383,
+    "ast_hash": "19ce5a060ad4d5e75183195aea0973e4",
+    "semantic_hash": "19ce5a060ad4d5e75183195aea0973e4"
+  },
+  "Hephaestus/demo/tests/test_agents_layer2.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.692673,
+    "ast_hash": "5422c220efe6486ce8a12109fc9eb5fb",
+    "semantic_hash": "5422c220efe6486ce8a12109fc9eb5fb"
+  },
+  "Hephaestus/demo/tests/test_client.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.692811,
+    "ast_hash": "8e42235f125073a27e1be9d869763376",
+    "semantic_hash": "8e42235f125073a27e1be9d869763376"
+  },
+  "Hephaestus/demo/tests/test_data.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.692925,
+    "ast_hash": "abf2761470bb6b7754662a6931c077ae",
+    "semantic_hash": "abf2761470bb6b7754662a6931c077ae"
+  },
+  "Hephaestus/demo/tests/test_fhir_sim.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6930368,
+    "ast_hash": "b0a022230fb3ed85c2326c8997f770ed",
+    "semantic_hash": "b0a022230fb3ed85c2326c8997f770ed"
+  },
+  "Hephaestus/demo/tests/test_llm_stub.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6931386,
+    "ast_hash": "8f8dbfe18a748045340c2cf0ed99e5c3",
+    "semantic_hash": "8f8dbfe18a748045340c2cf0ed99e5c3"
+  },
+  "Hephaestus/demo/tests/test_setup.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6932476,
+    "ast_hash": "c76aba020dea64bb7df65a0be9cb87f0",
+    "semantic_hash": "c76aba020dea64bb7df65a0be9cb87f0"
+  },
+  "Hephaestus/demo/video/__init__.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6933942,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Hephaestus/demo/video/build.sh": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6935074,
+    "ast_hash": "5b24c109550dce7b23f82527bbae2ed6",
+    "semantic_hash": "5b24c109550dce7b23f82527bbae2ed6"
+  },
+  "Hephaestus/demo/video/record.cjs": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6936126,
+    "ast_hash": "309cde535d7845513372e7e5262ef7ff",
+    "semantic_hash": "309cde535d7845513372e7e5262ef7ff"
+  },
+  "Hephaestus/demo/video/run_chapters.sh": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6937418,
+    "ast_hash": "ace56b02ad22f474dd14a4603b5aefe5",
+    "semantic_hash": "ace56b02ad22f474dd14a4603b5aefe5"
+  },
+  "Hephaestus/demo/video/stack.py": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6940014,
+    "ast_hash": "8f31c4055ca8a9099b3ac993afb98835",
+    "semantic_hash": "8f31c4055ca8a9099b3ac993afb98835"
+  },
+  "Hephaestus/demo/video/stub_rules.json": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.694208,
+    "ast_hash": "59a384fceccbbd4e65b136927661ea20",
+    "semantic_hash": "59a384fceccbbd4e65b136927661ea20",
+    "ast_empty": true
+  },
+  "Hephaestus/dev.sh": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794892256.6942132,
+    "ast_hash": "6ccbf91a07579db038be14d451d0830d",
+    "semantic_hash": "6ccbf91a07579db038be14d451d0830d"
+  },
+  "Hephaestus/infra/backup.sh": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794892256.6945155,
+    "ast_hash": "6730f0caf2ed690fed55788094d000b6",
+    "semantic_hash": "6730f0caf2ed690fed55788094d000b6"
+  },
+  "Hephaestus/infra/docker-compose.prod.yml": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794892256.6947281,
+    "ast_hash": "8e5d8424c3e44e2810c9fc22ba5ba1cc",
+    "semantic_hash": "8e5d8424c3e44e2810c9fc22ba5ba1cc"
+  },
+  "Hephaestus/infra/docker-compose.yml": {
+    "mtime": 1794982306.8524082,
+    "seen": 1795064754.773897,
+    "ast_hash": "365b81b486461f8552728e5da0e070a6",
+    "semantic_hash": ""
+  },
+  "Hephaestus/infra/postgres-init/10-stores-role.sh": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.695134,
+    "ast_hash": "87ca530f21685a481735deebe56dbedc",
+    "semantic_hash": "87ca530f21685a481735deebe56dbedc"
+  },
+  "Hephaestus/tests/brightline_dictionary.json": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.6953907,
+    "ast_hash": "59e9456210434f33b56ffab2116e9452",
+    "semantic_hash": "59e9456210434f33b56ffab2116e9452",
+    "ast_empty": true
+  },
+  "Hephaestus/tests/clinic_answer_key.json": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.695395,
+    "ast_hash": "a0f44242755937b3b4e8bed6558331ac",
+    "semantic_hash": "a0f44242755937b3b4e8bed6558331ac",
+    "ast_empty": true
+  },
+  "Hephaestus/tests/clinic_dictionary.json": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.6953983,
+    "ast_hash": "a60bb3dc0f1a4e9b9aac1afdde313a9a",
+    "semantic_hash": "a60bb3dc0f1a4e9b9aac1afdde313a9a",
+    "ast_empty": true
+  },
+  "Hephaestus/tests/generate_clinic.py": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.6954014,
+    "ast_hash": "d0f23e61f159bf91d9617130028aada8",
+    "semantic_hash": "d0f23e61f159bf91d9617130028aada8"
+  },
+  "Hephaestus/tests/generate_nimbus.py": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794892256.695623,
+    "ast_hash": "f0e4c45b6ddaf9d90b1d832124425f40",
+    "semantic_hash": "f0e4c45b6ddaf9d90b1d832124425f40"
+  },
+  "Hephaestus/tests/manual/test_step5_verification.py": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.695734,
+    "ast_hash": "1807556038346d2c8dd9fc22c4f09034",
+    "semantic_hash": "1807556038346d2c8dd9fc22c4f09034"
+  },
+  "Hephaestus/tests/nimbus_answer_key.json": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.6958487,
+    "ast_hash": "b734e7922cb838377f84926d968002d7",
+    "semantic_hash": "b734e7922cb838377f84926d968002d7",
+    "ast_empty": true
+  },
+  "Hephaestus/tests/nimbus_dictionary.json": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.695851,
+    "ast_hash": "1dc087797be599676b02dd2192b0cb9a",
+    "semantic_hash": "1dc087797be599676b02dd2192b0cb9a",
+    "ast_empty": true
+  },
+  "Hephaestus/tests/refresh_clinic_prompts.py": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.6958532,
+    "ast_hash": "45ff0444f217ce3339a97b35c8ea9f59",
+    "semantic_hash": "45ff0444f217ce3339a97b35c8ea9f59"
+  },
+  "Hephaestus/tests/run_local.py": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.6959624,
+    "ast_hash": "5a1fa6c3ddd01422a1dbdb6cb886848a",
+    "semantic_hash": "5a1fa6c3ddd01422a1dbdb6cb886848a"
+  },
+  "Hephaestus/tests/setup_clinic_demo.py": {
+    "mtime": 1794832352.7100594,
+    "seen": 1794892256.6961422,
+    "ast_hash": "1955bbd3b562b64896430ebf9086bce7",
+    "semantic_hash": "1955bbd3b562b64896430ebf9086bce7"
+  },
+  "Hephaestus/apps/web/app/api/chat/privacy-guard.ts": {
+    "mtime": 1794895400.0003695,
+    "seen": 1794899633.4264731,
+    "ast_hash": "c33ea71d60c911819271357eecae4989",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/manual/check_fundamentals.sh": {
+    "mtime": 1794907597.8873131,
+    "seen": 1794908739.4536483,
+    "ast_hash": "b7831e297323e25265fbf096b36461a8",
+    "semantic_hash": ""
+  },
+  "Hephaestus/README.md": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794899633.453871,
+    "ast_hash": "b99548a0296e286d42614303ed5f1658",
+    "semantic_hash": ""
+  },
+  "Hephaestus/SECURITY_NOTICE.md": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794899633.453873,
+    "ast_hash": "8651d3654a39915e3ad34bf1cffc958a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/README.md": {
+    "mtime": 1794832352.4879525,
+    "seen": 1794899633.453874,
+    "ast_hash": "2e01d3d11ee765352db5e7b3e851c0a3",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/LIVE_DEMO.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538758,
+    "ast_hash": "18b539c1d380071df73614a684294182",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/README.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538772,
+    "ast_hash": "18b001f1944a0650a38b17f1587e88e3",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/care_plan.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538789,
+    "ast_hash": "8e0418a62f0dcb2adbe45a1a1faaa445",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/chief_of_staff.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.45388,
+    "ast_hash": "e037709f630b19fed9cd5dab08ce2a3e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/documentation.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.453881,
+    "ast_hash": "dd61001f24b7ade1ca4f8ccb5b39d388",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/lab_coordinator.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538827,
+    "ast_hash": "4edd20e104eda8ce33168ac5b7084a72",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/receptionist.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538841,
+    "ast_hash": "ecc212e267dada6484c6a891988cd73e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/prompts/records_sub.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538856,
+    "ast_hash": "015b42ab94d051a634aff057b9ed40d8",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/story.md": {
+    "mtime": 1794832352.662688,
+    "seen": 1794899633.4538867,
+    "ast_hash": "9ec4c91b82f2da6b71a0748b6e187279",
+    "semantic_hash": ""
+  },
+  "Hephaestus/demo/medical_office/transcripts/asha_call.txt": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.453888,
+    "ast_hash": "0edd340bd39024d15c32dd4a722f48da",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/CODE_REVIEW.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538894,
+    "ast_hash": "2c688d69871f5bd85896240afd639b61",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/DEPLOY.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538903,
+    "ast_hash": "859d34f2edb7ba29f1588fb2bea181d0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/EDITIONS.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538915,
+    "ast_hash": "f55ab56b0a5db8c7f49db6747bc7e2fe",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/MODULES.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538932,
+    "ast_hash": "14cc6ec91f4541a0f8ecf4c451e572d9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/USECASE_MEDICAL.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538946,
+    "ast_hash": "c9795b75e6f5dbf930427457805b4a75",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-14-app-builder-slice-1.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.453896,
+    "ast_hash": "75a63d32ca146748e10a3f0fadaf7352",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-14-app-builder-slice-2.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538972,
+    "ast_hash": "f63a8725c5af0736972080d314b2d450",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-app-builder-slice-3.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4538987,
+    "ast_hash": "fe7f362d19c6f253205ba0224809102e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-data-stores-slice-2.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4539006,
+    "ast_hash": "cd80be6a98dcc7711ec0cc3b890d5b17",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-graph-app-blocks.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.453902,
+    "ast_hash": "506dd43ef23b2ed3af89edce70c3b5b4",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-helixdb-graph-search.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4539037,
+    "ast_hash": "e393b75fb3ea50fcdd550bb99f50948d",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-knowledge-slice-1.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.4539049,
+    "ast_hash": "0307e65d7f4c1f5c7ed9b998121beeb7",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-knowledge-slice-2.md": {
+    "mtime": 1794832352.6786537,
+    "seen": 1794899633.453906,
+    "ast_hash": "112ad79ff0c8003a7f7e20fc5fbcd87d",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-medical-office-demo.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539077,
+    "ast_hash": "19b6890ebc40726614a763a8b5864abe",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-ontology-slice-3a.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.453909,
+    "ast_hash": "d06399917b5355d4d3cf69b82138aafd",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/plans/2026-11-15-ontology-slice-3b.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539106,
+    "ast_hash": "ebed0eef64b28162728cd76d554369a7",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-14-app-builder-command-center-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539118,
+    "ast_hash": "f94af01e947a2c94e34c92c94521901c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-app-builder-slice-3-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539135,
+    "ast_hash": "5d3069909cbbc1e9a4e90eea807e81c6",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-data-stores-knowledge-ontology-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539146,
+    "ast_hash": "587fe4656c2822ec4c0fd6eeacab16c0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-graph-app-blocks-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539158,
+    "ast_hash": "92484bb2bfe428e69d3dda9122e5b37c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-helixdb-graph-search-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.4539173,
+    "ast_hash": "c8a65aedc7cd37aee1fcc95129750101",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-knowledge-slice-2-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.453919,
+    "ast_hash": "d0ffb86864ea64098ca988f277a79d37",
+    "semantic_hash": ""
+  },
+  "Hephaestus/docs/superpowers/specs/2026-11-15-medical-office-demo-design.md": {
+    "mtime": 1794832352.6943989,
+    "seen": 1794899633.45392,
+    "ast_hash": "a61dbce5ade5018b124c6da886f11623",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/TEST_GUIDE.md": {
+    "mtime": 1794832352.7007492,
+    "seen": 1794899633.453921,
+    "ast_hash": "0e11ffbc293733599beb01a649fcb76c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/public/brand/aavya-logo-primary-light.svg": {
+    "mtime": 1794832352.646878,
+    "seen": 1794899633.4539227,
+    "ast_hash": "dc06c456e7e84280bc9062d915424274",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/discovery.py": {
+    "mtime": 1794912350.318288,
+    "seen": 1794913959.9583528,
+    "ast_hash": "0df56a217056bba247d00591d1aa2dde",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_discovery.py": {
+    "mtime": 1794909327.2953882,
+    "seen": 1794913959.9637976,
+    "ast_hash": "77a0a2003b26be5bfdfb844d2987a9f3",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_router.py": {
+    "mtime": 1794907562.4958584,
+    "seen": 1794908739.3975916,
+    "ast_hash": "a835b131fb9b663ada6b3448d144ca1c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/agent_rules.py": {
+    "mtime": 1794910969.6250024,
+    "seen": 1794913959.9679306,
+    "ast_hash": "6697c2b27939d5643eb86b47bad3a66a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/discovery.py": {
+    "mtime": 1794909281.6155717,
+    "seen": 1794913959.969155,
+    "ast_hash": "e268abbd09bb0eb3c471d5a02f2697c0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_discovery.py": {
+    "mtime": 1794909327.2297256,
+    "seen": 1794913959.971468,
+    "ast_hash": "a2539e6c126646c46249a61cfdce866e",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_router.py": {
+    "mtime": 1794907343.1799898,
+    "seen": 1794908739.4034793,
+    "ast_hash": "3b00613ce4ca6db4333c9474632a755c",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/components/ontology/discover.tsx": {
+    "mtime": 1794909958.7930176,
+    "seen": 1794913959.9838188,
+    "ast_hash": "5e8e5adf06b7f71f4502abfb6e1cc643",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261117_a5d9f7b1c6e2_mfa.py": {
+    "mtime": 1794913278.204553,
+    "seen": 1794913959.9520702,
+    "ast_hash": "e1ba5115fcaa769422042cd602481beb",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261117_c8e4a2f6b1d9_test_suites.py": {
+    "mtime": 1794909743.7337358,
+    "seen": 1794913959.9520726,
+    "ast_hash": "46ef5b8ed90ecece35ad67d7eb01d3e1",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261117_d9f5b3a7c2e1_data_source_ssh.py": {
+    "mtime": 1794912350.308999,
+    "seen": 1794913959.9520743,
+    "ast_hash": "6768c30093a6ccbe78f4920d00bdce50",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261117_e2a6c4b8d3f0_secret_rotation.py": {
+    "mtime": 1794912728.0006294,
+    "seen": 1794913959.9520755,
+    "ast_hash": "694eb55c85a15afa8eee8a260e9bc917",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261117_f3b7d5c9e4a1_ai_usage.py": {
+    "mtime": 1794912876.1404245,
+    "seen": 1794913959.9520772,
+    "ast_hash": "d9045b499332da8ee989bd7751db0945",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/routes/tests.py": {
+    "mtime": 1794909817.6669183,
+    "seen": 1794913959.9554944,
+    "ast_hash": "312f44ff436a77239f8bdc24d8281324",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/ai_usage.py": {
+    "mtime": 1794912876.2608325,
+    "seen": 1794913959.9566805,
+    "ast_hash": "c30e8313e8a3079da74e57072e807bfc",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/mfa.py": {
+    "mtime": 1794913346.3294632,
+    "seen": 1794913959.9605129,
+    "ast_hash": "2f23da792508999d96dda6e259052b90",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/rotation.py": {
+    "mtime": 1794912762.878684,
+    "seen": 1794913959.9609997,
+    "ast_hash": "fbc20e25dc32e3a3708a6f627187fc17",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/test_suites.py": {
+    "mtime": 1794910199.2795799,
+    "seen": 1794913959.9616494,
+    "ast_hash": "8e24baa7dd3d3fed9e61145d21c1a7d7",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/tunnels.py": {
+    "mtime": 1794912473.0557494,
+    "seen": 1794913959.9617755,
+    "ast_hash": "fdcc3f0dee1da82c33492f839f811615",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_assistant_gateway.py": {
+    "mtime": 1794912985.9388492,
+    "seen": 1794913959.9633024,
+    "ast_hash": "016bcebe9d496435c398d6dfa27e40b5",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_auto_tests.py": {
+    "mtime": 1794910211.2889135,
+    "seen": 1794913959.9634485,
+    "ast_hash": "37f8105d70ceed2ee84d351793d6d50a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_email_setup.py": {
+    "mtime": 1794913063.0202043,
+    "seen": 1794913959.9639454,
+    "ast_hash": "320cd1ea19dda37b01102ed1ac97bcfd",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_mfa.py": {
+    "mtime": 1794985641.395047,
+    "seen": 1795064754.7370677,
+    "ast_hash": "41e7d686dcdb1826372610c875577ebd",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_rotation.py": {
+    "mtime": 1794912795.4067502,
+    "seen": 1794913959.966524,
+    "ast_hash": "ae456ca043254b4df7b868d9136b6b0a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_ssh_tunnel.py": {
+    "mtime": 1794912447.034159,
+    "seen": 1794913959.9668148,
+    "ast_hash": "5c51f091bfbc66a4631197269b886e34",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/model_hosts.py": {
+    "mtime": 1794912597.1833186,
+    "seen": 1794913959.9697099,
+    "ast_hash": "f57252c1aab4023d7fc06618a9b0b127",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/test_questions.py": {
+    "mtime": 1794910176.150885,
+    "seen": 1794913959.9703448,
+    "ast_hash": "f72f3e68369b1db485839c5c0b5760d5",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_model_hosts.py": {
+    "mtime": 1794912597.9799414,
+    "seen": 1794913959.9718912,
+    "ast_hash": "931cb467ced1ceafb45dbc84b149ecc2",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_no_ai_sql.py": {
+    "mtime": 1794910970.5918992,
+    "seen": 1794913959.9718933,
+    "ast_hash": "102857bcd44349fecb5580a1f13d9ff9",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_test_questions.py": {
+    "mtime": 1794910147.3924303,
+    "seen": 1794913959.9725873,
+    "ast_hash": "42c7f47888cea2ba7413070a4e5ae9f6",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/components/ontology/tests.tsx": {
+    "mtime": 1794910232.061814,
+    "seen": 1794913959.9839644,
+    "ast_hash": "b27cefd5d5989d914e9086068b4ec113",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/manual/check_ssh_tunnel.sh": {
+    "mtime": 1794913565.211416,
+    "seen": 1794913959.9979115,
+    "ast_hash": "01e59484e771d85363e6082935ee654b",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/access_report.py": {
+    "mtime": 1794986715.2945848,
+    "seen": 1795064754.7274072,
+    "ast_hash": "93d12e872313266a61d973c249a1f6b7",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_access_report.py": {
+    "mtime": 1794986651.1962025,
+    "seen": 1795064754.7335894,
+    "ast_hash": "844e24d2a13b9f7c107c255ad00e9c80",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_command_center.py": {
+    "mtime": 1794914798.8154454,
+    "seen": 1794978249.676624,
+    "ast_hash": "1c48d2dca78c096ed0414a40c512b0a2",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/citations.py": {
+    "mtime": 1794914191.439703,
+    "seen": 1794978249.6828492,
+    "ast_hash": "ebba13f30093f8303de6e3e58453402f",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_citations.py": {
+    "mtime": 1794914191.5125856,
+    "seen": 1794978249.6856983,
+    "ast_hash": "7a10312cc34a27a70e7b6fa5fb6614c1",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/2026-11-17-165756-local-command-caveatthe-command-below-was-run-d.txt": {
+    "mtime": 1794914882.6361282,
+    "seen": 1794978249.7125814,
+    "ast_hash": "523357836adc6a133465dab67fc32aca",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/migrations/versions/20261118_b6e1a8c2d4f7_workspace_require_mfa.py": {
+    "mtime": 1794985598.6757283,
+    "seen": 1795064754.7225177,
+    "ast_hash": "05482f9769453fef7048cfa31ec9f9a8",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/app/services/claude_chat.py": {
+    "mtime": 1794982237.502231,
+    "seen": 1795064754.7282665,
+    "ast_hash": "8f5026d5217decae8541c4bdeec211a0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/api/tests/test_claude_chat.py": {
+    "mtime": 1794982299.0208952,
+    "seen": 1795064754.735031,
+    "ast_hash": "a7c74779660104154e1e2f05e0e63fbb",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/claude_format.py": {
+    "mtime": 1794982209.7148948,
+    "seen": 1795064754.7406924,
+    "ast_hash": "d0b984fb3112b4a16c82d2aff539a094",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/agentforge_core/mcp.py": {
+    "mtime": 1794980664.5290396,
+    "seen": 1795064754.7419982,
+    "ast_hash": "c7de8d48cf2903a7161ffc08610ded52",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/core/tests/test_mcp.py": {
+    "mtime": 1794980669.069664,
+    "seen": 1795064754.7447104,
+    "ast_hash": "7b9410051236cb4364157866884474e0",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/claude_adapter.py": {
+    "mtime": 1794982209.7148948,
+    "seen": 1795064754.7644212,
+    "ast_hash": "d5f228da8bdcef3ab024be89978ba057",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/mcp_client.py": {
+    "mtime": 1794980696.708608,
+    "seen": 1795064754.7646537,
+    "ast_hash": "a49f1969032fee811194b4df575e7011",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/tests/test_claude_adapter.py": {
+    "mtime": 1794980331.2781923,
+    "seen": 1795064754.7652917,
+    "ast_hash": "6a771009f0593762c2ce621c155139fa",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/worker/tests/test_mcp.py": {
+    "mtime": 1794980779.6259573,
+    "seen": 1795064754.7678597,
+    "ast_hash": "2ced13770d285cfbf4d56fbd7d6dcf74",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/brightline_finance_db.sql": {
+    "mtime": 1794832352.7007492,
+    "seen": 1795065098.8347523,
+    "ast_hash": "068b0b1bce70eb2e5ae106ad053b8b5b",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/clinic_db.sql": {
+    "mtime": 1794832352.7007492,
+    "seen": 1795065098.8347523,
+    "ast_hash": "25c59bbdd7a9043e5c6bd3e36ffd4d4a",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/clinic_masked_views.sql": {
+    "mtime": 1794897664.5083358,
+    "seen": 1795065098.8347523,
+    "ast_hash": "065db8e477ef348ed3f082656b76e099",
+    "semantic_hash": ""
+  },
+  "Hephaestus/tests/nimbus_db.sql": {
+    "mtime": 1794832352.7100594,
+    "seen": 1795065098.8347523,
+    "ast_hash": "d06809b4b1c3abbfdfc9c0b5b877efb3",
+    "semantic_hash": ""
+  },
+  "Hephaestus/apps/web/package-lock.json": {
+    "mtime": 1794832352.646878,
+    "seen": 1794899633.4539242,
+    "ast_hash": "1f13d296711a5d2774e0a79054523c60",
+    "semantic_hash": ""
+  }
+}
