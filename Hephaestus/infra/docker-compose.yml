@@ -1,0 +1,150 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: agentforge
+      POSTGRES_USER: agentforge
+      POSTGRES_PASSWORD: agentforge-local
+    ports:
+      # 5433 on the Mac, so a Postgres you already run on 5432 does not get in the way
+      - "${POSTGRES_HOST_PORT:-5433}:5432"
+    volumes:
+      - hephaestus-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentforge -d agentforge"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  temporal:
+    image: temporalio/temporal:1.5.1
+    command: ["server", "start-dev", "--ip", "0.0.0.0"]
+    ports:
+      - "7233:7233"
+      - "8233:8233"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Mailpit: a local test inbox - every email Hephaestus sends shows up at http://localhost:8025 (never delivered).
+  mailpit:
+    image: axllent/mailpit:v1.21
+    profiles: ["mail"]
+    ports:
+      - "8025:8025"
+
+  # HelixDB: graph and meaning search over the ontology. Optional: start it with `--profile graph` and set
+  # HELIX_URL=http://helixdb:6969 for the API. Pinned by digest; read its licence terms before redistributing.
+  helixdb:
+    image: ghcr.io/helixdb/helixdb:v0.0.12@sha256:f22b50fdab8fadbf8b5a881e656f293fdf5c688bad018f503b8dbc2f0f29543d
+    profiles: ["graph"]
+    restart: unless-stopped
+    environment:
+      HELIX_DATA_DIR: /var/lib/helix
+    volumes:
+      - helix-data:/var/lib/helix
+    ports:
+      - "6969:6969"
+
+
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://agentforge:agentforge-local@postgres:5432/agentforge
+      # PostgreSQL stores (Company data > Create a PostgreSQL store); empty turns them off
+      DATA_STORES_ADMIN_URL: postgresql+psycopg://agentforge:agentforge-local@postgres:5432/agentforge
+      HELIX_URL: ${HELIX_URL:-}
+      TEMPORAL_ADDRESS: temporal:7233
+      TEMPORAL_TASK_QUEUE: agentforge
+      REDIS_URL: redis://redis:6379/0
+      CORS_ORIGINS: http://localhost:3000
+      HEPHAESTUS_API_URL: ${HEPHAESTUS_API_URL:-}
+      HEPHAESTUS_API_KEY: ${HEPHAESTUS_API_KEY:-}
+      HEPHAESTUS_MODEL: ${HEPHAESTUS_MODEL:-gpt-4o-mini}
+      # Groq is used when HEPHAESTUS_* is empty
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-opus-5-5}
+      # private AI model servers on your own network (e.g. http://ollama:11434/v1) - data never leaves
+      PRIVATE_MODEL_URLS: ${PRIVATE_MODEL_URLS:-}
+      AUTH_REQUIRED: ${AUTH_REQUIRED:-true}
+      AGENTFORGE_EDITION: ${AGENTFORGE_EDITION:-full}
+      AGENTFORGE_MODULES: ${AGENTFORGE_MODULES:-}
+      AGENTFORGE_SUPERADMIN_EMAILS: ${AGENTFORGE_SUPERADMIN_EMAILS:-}
+      # accounts - local development defaults: @aavya.com may sign up without the email link (mail goes to the log)
+      SIGNUP_ALLOWED_DOMAINS: ${SIGNUP_ALLOWED_DOMAINS:-aavya.com}
+      ALLOWED_EMAIL_DOMAINS: ${ALLOWED_EMAIL_DOMAINS:-}
+      EMAIL_VERIFICATION_REQUIRED: ${EMAIL_VERIFICATION_REQUIRED:-false}
+      PASSWORD_MIN_LENGTH: ${PASSWORD_MIN_LENGTH:-15}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8000}
+      PUBLIC_APP_URL: ${PUBLIC_APP_URL:-http://localhost:3000}
+      # email: console = written to the API log. For a real inbox while testing: MAIL_BACKEND=smtp,
+      # SMTP_HOST=mailpit, SMTP_PORT=1025, SMTP_STARTTLS=false and start with --profile mail (UI: localhost:8025)
+      MAIL_BACKEND: ${MAIL_BACKEND:-console}
+      MAIL_FROM: ${MAIL_FROM:-Hephaestus <no-reply@localhost>}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USERNAME: ${SMTP_USERNAME:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_SSL: ${SMTP_SSL:-false}
+      SMTP_STARTTLS: ${SMTP_STARTTLS:-true}
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:-dev-internal-token-change-me}
+      CREDENTIALS_MASTER_KEY: ${CREDENTIALS_MASTER_KEY:-}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      temporal:
+        condition: service_started
+
+  worker:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+    environment:
+      TEMPORAL_ADDRESS: temporal:7233
+      LLM_ALLOWED_HOSTS: ${LLM_ALLOWED_HOSTS:-}  # extra model servers blocks may name
+      PRIVATE_MODEL_URLS: ${PRIVATE_MODEL_URLS:-}  # private model servers on your own network
+      TEMPORAL_TASK_QUEUE: agentforge
+      AGENTFORGE_API_URL: http://api:8000
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:-dev-internal-token-change-me}
+    depends_on:
+      temporal:
+        condition: service_started
+      api:
+        condition: service_started
+
+  web:
+    build:
+      context: ..
+      dockerfile: apps/web/Dockerfile
+      args:
+        API_PROXY_URL: http://api:8000
+    environment:
+      # Builder assistant in the editor: the AI key stays in the API (model gateway, /hephaestus/llm) - never here
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
+      GROQ_FALLBACK_MODELS: ${GROQ_FALLBACK_MODELS:-openai/gpt-oss-20b,qwen/qwen3.8-27b}
+      INTERNAL_API_URL: http://api:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_started
+
+volumes:
+  hephaestus-postgres:
+  redis-data:
+  helix-data:

@@ -1,0 +1,20 @@
+SIMULATED CALL TRANSCRIPT - synthetic demo data, invented patient.
+Phone call, Dr. Neha Rao and Asha Sharma (P001), this morning, 12 minutes.
+
+Dr. Rao: Good morning, Ms. Sharma. I saw your message about chest tightness and your potassium result came back
+this morning. How are you feeling right now?
+Asha: Better than last night. The tightness comes when I climb the stairs to my flat, two flights. It goes away
+after a few minutes of rest. No pain right now.
+Dr. Rao: Any shortness of breath, sweating, or pain going to your arm or jaw?
+Asha: A little breathless on the stairs. No sweating, nothing in my arm.
+Dr. Rao: Have you had any palpitations, muscle weakness, or tingling?
+Asha: No palpitations. Maybe a bit tired.
+Dr. Rao: You are taking lisinopril 20 mg once a day?
+Asha: Yes, every morning. I'm almost out.
+Dr. Rao: Your potassium this morning was 5.9, higher than before. I want to repeat it tomorrow morning, and I'll
+decide about the lisinopril once I see that result - please don't take any potassium supplements or salt
+substitutes in the meantime. Your cardiology referral from three weeks ago still has no appointment; we will call
+them today to get it booked. If the chest tightness comes at rest, lasts more than a few minutes, or you get pain in
+your arm or jaw, call 911 straight away.
+Asha: Okay. Tomorrow morning for the blood test.
+Dr. Rao: Yes. The office will book it and confirm by text.

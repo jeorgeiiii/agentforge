@@ -1,0 +1,9 @@
+# Secret scan settings (CI runs the free gitleaks CLI; the GitHub action needs a paid licence for organisations).
+# Default rules, plus an allowlist for the fake keys the tests use on purpose. Never allowlist a real value:
+# rotate it instead (SECURITY_NOTICE.md).
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fake keys in tests"
+regexes = ['''sk-test-[0-9]+''', '''sk-ant-DO-NOT-PRINT-[0-9]+''']

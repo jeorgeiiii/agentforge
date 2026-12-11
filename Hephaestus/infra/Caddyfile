@@ -1,0 +1,43 @@
+# Hephaestus HTTPS front door (Caddy). SITE_ADDRESS is the public host name, for example
+# hephaestus-staging.aavya.com; Caddy gets and renews its Let's Encrypt certificate by itself
+# (ports 80 and 443 must be open and the DNS record must point at this server first).
+{
+	email {$ACME_EMAIL}
+}
+
+{$SITE_ADDRESS} {
+	# worker-only routes are never served to the internet
+	handle /api/internal* {
+		respond 404
+	}
+
+	# the builder assistant is a route of the web app itself (exactly /api/chat; /api/chat/<id>/messages is the API's)
+	handle /api/chat {
+		reverse_proxy {$WEB_UPSTREAM:web:3000}
+	}
+
+	# the API, without the /api prefix (the same mapping the web app's own /api proxy uses)
+	handle_path /api/* {
+		# agent chat and run progress stream as they happen: pass them on at once, uncompressed
+		reverse_proxy {$API_UPSTREAM:api:8000} {
+			flush_interval -1
+		}
+	}
+
+	handle {
+		encode zstd gzip
+		reverse_proxy {$WEB_UPSTREAM:web:3000}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	log {
+		output stdout
+		format json
+	}
+}

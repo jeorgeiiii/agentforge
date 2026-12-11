@@ -1,0 +1,48 @@
+{
+  "critical_unreviewed": [
+    9061,
+    9062
+  ],
+  "abnormal_unreviewed": [
+    9063,
+    9064,
+    9065
+  ],
+  "abnormal_no_flag": [
+    9066
+  ],
+  "overdue_orders": [
+    5067,
+    5068
+  ],
+  "stat_overdue": [
+    5069
+  ],
+  "no_follow_up": [
+    9067
+  ],
+  "orphan_result": [
+    9068
+  ],
+  "duplicate_pending": [
+    5071,
+    5072
+  ],
+  "referral_no_appt": [
+    601
+  ],
+  "referral_no_report": [
+    602
+  ],
+  "report_unreviewed": [
+    603
+  ],
+  "unsigned_notes": [
+    3003,
+    3004
+  ],
+  "todays_appointments": 8,
+  "no_shows_yesterday": [
+    7010
+  ]
+}

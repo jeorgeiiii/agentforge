@@ -1,0 +1,66 @@
+# --- secrets: never commit (use .env.example as the template) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- dependencies ---
+node_modules/
+.venv/
+venv/
+
+# --- build output / caches ---
+.next/
+out/
+dist/
+# Python build output (not the web app's /build route)
+build/
+!apps/web/app/build/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- local data ---
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# --- local tool output ---
+graphify-out/
+.DS_Store
+Thumbs.db
+
+# --- uploaded files (local storage backend) ---
+storage/
+
+# --- separate Next.js verification build output ---
+.next-build/
+
+# --- production secrets for docker-compose.prod.yml ---
+infra/production.env
+
+# --- local test login details (never commit) ---
+test-accounts.local.md
+
+# --- editor / Office lock files ---
+~$*
+
+# --- local file storage written by the API at run time ---
+apps/api/storage/
+
+# --- local test toolkit (Python and packages for the sandbox VM) ---
+.devkit/
+.superpowers/
+
+# demo recordings (large, rebuilt from demo/video)
+demo/video/out/
+demo/rehearsal/
+
+# exported Claude Code sessions (contain test logins)
+agentforge-session*

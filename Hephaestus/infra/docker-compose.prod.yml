@@ -1,0 +1,235 @@
+# AgentForge - production stack (one server). Usage, from the infra/ folder:
+#   cp production.env.example production.env     # fill in every value
+#   docker compose -f docker-compose.prod.yml --env-file production.env up -d --build
+# `${VAR:?...}` = compose refuses to start when a required secret is missing.
+# With graph search: add `--profile graph` (and HELIX_URL=http://helixdb:6969).
+# Caddy (below) is the HTTPS front door: set SITE_ADDRESS to the public host name and open ports 80 and 443.
+# Step-by-step: docs/DEPLOY.md. Backups: infra/backup.sh.
+
+name: ${COMPOSE_PROJECT_NAME:-hephaestus}
+
+x-logging: &logging   # bounded logs: they can hold invite links and URLs
+  driver: json-file
+  options: { max-size: "20m", max-file: "5" }
+
+x-api-env: &api-env
+  APP_ENV: production
+  # Which products this customer gets (see docs/EDITIONS.md). Anything not listed does not exist for them.
+  AGENTFORGE_EDITION: ${AGENTFORGE_EDITION:-full}
+  AGENTFORGE_MODULES: ${AGENTFORGE_MODULES:-}
+  AGENTFORGE_SUPERADMIN_EMAILS: ${AGENTFORGE_SUPERADMIN_EMAILS:?set AGENTFORGE_SUPERADMIN_EMAILS}
+  DATABASE_URL: postgresql+psycopg://agentforge:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/agentforge
+  # the data-store login made by postgres-init/ (empty password = PostgreSQL stores off)
+  DATA_STORES_ADMIN_URL: ${DATA_STORES_ADMIN_URL:-${STORES_DB_PASSWORD:+postgresql+psycopg://hephaestus_stores:${STORES_DB_PASSWORD}@postgres:5432/agentforge}}
+  HELIX_URL: ${HELIX_URL:-}
+  HELIX_API_KEY: ${HELIX_API_KEY:-}
+  KNOWLEDGE_MODEL_CACHE_DIR: /app/models   # the embedding model is downloaded once into the api-models volume
+  TEMPORAL_ADDRESS: temporal:7233
+  TEMPORAL_TASK_QUEUE: agentforge
+  REDIS_URL: redis://redis:6379/0
+  AUTH_REQUIRED: "true"
+  # who may get in (they were in production.env.example but never reached the API before)
+  SIGNUP_ALLOWED_DOMAINS: ${SIGNUP_ALLOWED_DOMAINS:-}
+  ALLOWED_EMAIL_DOMAINS: ${ALLOWED_EMAIL_DOMAINS:-}
+  EMAIL_VERIFICATION_REQUIRED: ${EMAIL_VERIFICATION_REQUIRED:-true}
+  PASSWORD_MIN_LENGTH: ${PASSWORD_MIN_LENGTH:-15}
+  SESSION_COOKIE_SECURE: "true"
+  RATE_LIMIT_FAIL_CLOSED: "true"
+  LOG_FORMAT: json
+  TRUSTED_PROXIES: ${TRUSTED_PROXIES:-172.30.0.10}   # Caddy's fixed address on this network
+  CORS_ORIGINS: ${PUBLIC_APP_URL:?set PUBLIC_APP_URL}
+  PUBLIC_APP_URL: ${PUBLIC_APP_URL}
+  PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:?set PUBLIC_BASE_URL}
+  INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?set INTERNAL_API_TOKEN}
+  CREDENTIALS_MASTER_KEY: ${CREDENTIALS_MASTER_KEY:?set CREDENTIALS_MASTER_KEY}
+  FILE_SIGNING_KEY: ${FILE_SIGNING_KEY:-}
+  GROQ_API_KEY: ${GROQ_API_KEY:-}
+  GROQ_MODEL: ${GROQ_MODEL:-}
+  HEPHAESTUS_API_URL: ${HEPHAESTUS_API_URL:-}
+  HEPHAESTUS_API_KEY: ${HEPHAESTUS_API_KEY:-}
+  HEPHAESTUS_MODEL: ${HEPHAESTUS_MODEL:-}
+  MAIL_BACKEND: ${MAIL_BACKEND:-smtp}
+  MAIL_FROM: ${MAIL_FROM:-}
+  SMTP_HOST: ${SMTP_HOST:-}
+  SMTP_PORT: ${SMTP_PORT:-587}
+  SMTP_USERNAME: ${SMTP_USERNAME:-}
+  SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+  SMTP_SSL: ${SMTP_SSL:-false}
+  SMTP_STARTTLS: ${SMTP_STARTTLS:-true}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  CREDENTIALS_MASTER_KEY_ID: ${CREDENTIALS_MASTER_KEY_ID:-k1}
+  CREDENTIALS_PREVIOUS_KEYS: ${CREDENTIALS_PREVIOUS_KEYS:-}
+  OAUTH_GOOGLE_CLIENT_ID: ${OAUTH_GOOGLE_CLIENT_ID:-}
+  OAUTH_GOOGLE_CLIENT_SECRET: ${OAUTH_GOOGLE_CLIENT_SECRET:-}
+  OAUTH_GITHUB_CLIENT_ID: ${OAUTH_GITHUB_CLIENT_ID:-}
+  OAUTH_GITHUB_CLIENT_SECRET: ${OAUTH_GITHUB_CLIENT_SECRET:-}
+  OAUTH_SLACK_CLIENT_ID: ${OAUTH_SLACK_CLIENT_ID:-}
+  OAUTH_SLACK_CLIENT_SECRET: ${OAUTH_SLACK_CLIENT_SECRET:-}
+  SSO_ENABLED: ${SSO_ENABLED:-false}
+  OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+  OTEL_EXPORTER_OTLP_HEADERS: ${OTEL_EXPORTER_OTLP_HEADERS:-}
+  MODEL_PRICES: ${MODEL_PRICES:-}
+  STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+  S3_BUCKET: ${S3_BUCKET:-}
+  S3_REGION: ${S3_REGION:-us-east-1}
+  S3_ENDPOINT_URL: ${S3_ENDPOINT_URL:-}
+  S3_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID:-}
+  S3_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY:-}
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      POSTGRES_DB: agentforge
+      POSTGRES_USER: agentforge
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      STORES_DB_PASSWORD: ${STORES_DB_PASSWORD:-}   # read once by postgres-init/10-stores-role.sh
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentforge -d agentforge"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # no "ports:" - the database is only reachable inside this network
+
+  temporal:
+    # durable Temporal (stores workflow history in Postgres), unlike `start-dev` which forgets on restart
+    image: temporalio/auto-setup:1.25.2
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      DB: postgres12
+      DB_PORT: 5432
+      POSTGRES_USER: agentforge
+      POSTGRES_PWD: ${POSTGRES_PASSWORD}
+      POSTGRES_SEEDS: postgres
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    logging: *logging
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # HelixDB: graph and meaning search over the ontology. Optional: start it with `--profile graph` and set
+  # HELIX_URL=http://helixdb:6969 for the API. Pinned by digest; read its licence terms before redistributing.
+  helixdb:
+    image: ghcr.io/helixdb/helixdb:v0.0.12@sha256:f22b50fdab8fadbf8b5a881e656f293fdf5c688bad018f503b8dbc2f0f29543d
+    profiles: ["graph"]
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      HELIX_DATA_DIR: /var/lib/helix
+    volumes:
+      - helix-data:/var/lib/helix
+    # no published port: only the API reaches it, on the internal network
+
+
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    restart: unless-stopped
+    environment: *api-env
+    logging: *logging
+    volumes:
+      - api-storage:/app/storage   # uploaded files when STORAGE_BACKEND=local
+      - api-models:/app/models     # the knowledge embedding model (about 130 MB)
+    # no "ports:": only Caddy (and the web app and worker) reach it, inside this network
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      temporal:
+        condition: service_started
+
+  worker:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+    restart: unless-stopped
+    environment:
+      APP_ENV: production          # also keeps the development-only FHIR switch off in the worker
+      LOG_FORMAT: json
+      TEMPORAL_ADDRESS: temporal:7233
+      TEMPORAL_TASK_QUEUE: agentforge
+      AGENTFORGE_API_URL: http://api:8000
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN}
+      LLM_ALLOWED_HOSTS: ${LLM_ALLOWED_HOSTS:-}   # extra AI hosts besides OpenAI, Anthropic, Groq, OpenRouter...
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    logging: *logging
+    depends_on:
+      api:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ..
+      dockerfile: apps/web/Dockerfile
+      args:
+        API_PROXY_URL: http://api:8000
+    restart: unless-stopped
+    environment:
+      INTERNAL_API_URL: http://api:8000        # server-side calls from the web app
+      GROQ_API_KEY: ${GROQ_API_KEY:-}          # the builder assistant (a new key; never the leaked one)
+      GROQ_MODEL: ${GROQ_MODEL:-}
+      GROQ_FALLBACK_MODELS: ${GROQ_FALLBACK_MODELS:-}
+    logging: *logging
+    # no "ports:": only Caddy reaches it
+    depends_on:
+      api:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2.8.4-alpine
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS, the public host name}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL, where Let's Encrypt sends certificate warnings}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data       # certificates: keep this volume, or Let's Encrypt limits can bite on rebuilds
+      - caddy-config:/config
+    logging: *logging
+    networks:
+      default:
+        ipv4_address: 172.30.0.10
+    depends_on:
+      api:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
+          ip_range: 172.30.0.128/25   # other containers get .128 and up, so Caddy's .10 is never taken
+
+volumes:
+  postgres-data:
+  redis-data:
+  api-storage:
+  helix-data:
+  api-models:
+  caddy-data:
+  caddy-config:

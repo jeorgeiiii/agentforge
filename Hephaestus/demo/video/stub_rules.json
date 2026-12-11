@@ -1,0 +1,227 @@
+[
+ {
+  "system_contains": "You sort items into categories",
+  "last_contains": "chest",
+  "json": {
+   "results": [
+    {
+     "id": 1,
+     "category": "urgent_symptom",
+     "confidence": "high",
+     "reason": "Chest tightness on exertion"
+    }
+   ]
+  }
+ },
+ {
+  "agent": "receptionist",
+  "last_role": "tool",
+  "last_contains": "created",
+  "content": "Thank you, Ms. Sharma. Because you mentioned chest tightness, I have flagged this as urgent for Dr. Rao. If it is severe, getting worse or happens at rest, call 911 or go to the nearest emergency department now. Your refill request is with the doctor too; the practice will contact you today."
+ },
+ {
+  "agent": "receptionist",
+  "last_role": "tool",
+  "last_contains": "P001",
+  "tool": "create_task",
+  "args": {
+   "title": "Lisinopril refill request - A.S. (P001)",
+   "assignee": "Dr. Neha Rao",
+   "details": "Asks for a lisinopril refill; almost out.",
+   "priority": "normal",
+   "dedupe_key": "msg:P001:refill"
+  }
+ },
+ {
+  "agent": "receptionist",
+  "last_role": "user",
+  "tool": "find_patient",
+  "args": {
+   "action": "find",
+   "type": "patient",
+   "filters": [
+    {
+     "property": "name",
+     "op": "contains",
+     "value": "Asha Sharma"
+    }
+   ]
+  }
+ },
+ {
+  "system_contains": "You write a summary of records",
+  "json": {
+   "statements": [
+    {
+     "text": "Potassium 5.9 mmol/L this morning, flagged H.",
+     "kind": "fact",
+     "sources": [
+      "obs-0030"
+     ]
+    },
+    {
+     "text": "Potassium has risen: 4.6, then 4.8, then 5.9.",
+     "kind": "inference",
+     "sources": [
+      "obs-0025",
+      "obs-0027",
+      "obs-0030"
+     ],
+     "reason": "three results in date order"
+    },
+    {
+     "text": "Takes Lisinopril 20 mg once daily.",
+     "kind": "fact",
+     "sources": [
+      "med-001-1"
+     ]
+    }
+   ],
+   "gaps": [],
+   "conflicts": []
+  }
+ },
+ {
+  "agent": "lab_coordinator",
+  "last_role": "tool",
+  "last_contains": "P001",
+  "content": "{\"followups\": [{\"followup_id\": \"L-obs-0030\", \"patient_id\": \"P001\", \"observation_id\": \"obs-0030\", \"test\": \"Potassium\", \"value\": \"5.9 mmol/L\", \"flag\": \"H\", \"status\": \"open\", \"task_id\": \"\", \"acknowledged_at\": null, \"decision\": null, \"notified_at\": null}]}"
+ },
+ {
+  "agent": "lab_coordinator",
+  "last_role": "user",
+  "tool": "find_patient",
+  "args": {
+   "action": "find",
+   "type": "patient",
+   "filters": [
+    {
+     "property": "fhir_id",
+     "op": "=",
+     "value": "pt-001"
+    }
+   ]
+  }
+ },
+ {
+  "agent": "records_sub",
+  "last_role": "tool",
+  "content": "Potassium 5.9 mmol/L this morning [obs-0030]; 4.8 three months ago [obs-0027]."
+ },
+ {
+  "agent": "records_sub",
+  "last_role": "user",
+  "tool": "ehr",
+  "args": {
+   "action": "search",
+   "resource_type": "Observation",
+   "params": {
+    "patient": "pt-001",
+    "code": "2823-3"
+   }
+  }
+ },
+ {
+  "agent": "chief_of_staff",
+  "last_role": "tool",
+  "last_contains": "obs-0030",
+  "content": "{\"briefing\": \"Decisions only you can make:\\n- URGENT: potassium 5.9 mmol/L for A.S. (P001) [obs-0030], not yet reviewed.\\nToday: ED shift 07:00-19:00.\\nWatch list: cardiology referral for A.S. (P001) waiting 21 days [R-001].\\nHandled for you: nothing yet.\"}"
+ },
+ {
+  "agent": "chief_of_staff",
+  "last_role": "tool",
+  "tool": "records_analyst",
+  "args": {
+   "task": "Latest potassium results for fhir patient pt-001, with dates."
+  }
+ },
+ {
+  "agent": "chief_of_staff",
+  "last_role": "user",
+  "tool": "practice_objects",
+  "args": {
+   "action": "find",
+   "type": "referral",
+   "filters": [
+    {
+     "property": "status",
+     "op": "=",
+     "value": "sent"
+    }
+   ]
+  }
+ },
+ {
+  "agent": "documentation",
+  "json": {
+   "subjective": "Chest tightness on two flights of stairs, eases with rest; a little breathless.",
+   "objective": "Phone call; no examination. Potassium 5.9 this morning.",
+   "assessment": "For Dr. Rao to complete.",
+   "plan": "Repeat potassium tomorrow morning.\nDecide on lisinopril after the result.\nBook cardiology.",
+   "follow_ups": [
+    {
+     "title": "Book potassium recheck for tomorrow morning - A.S. (P001)",
+     "details": "Per call.",
+     "priority": "high",
+     "assignee": "Front desk"
+    },
+    {
+     "title": "Call cardiology to book A.S. (P001) - referral R-001 waiting 21 days",
+     "details": "Per call.",
+     "priority": "high",
+     "assignee": "Front desk"
+    }
+   ]
+  }
+ },
+ {
+  "system_contains": "drafts",
+  "json": {
+   "drafts": [
+    {
+     "id": 1,
+     "body": "Hi Ravi, your HbA1c test is overdue. Please reply or call us to book. - Dr. Neha Rao's office"
+    },
+    {
+     "id": 2,
+     "body": "Hi Fatima, your diabetic eye exam is overdue. Please reply or call us to book. - Dr. Neha Rao's office"
+    }
+   ]
+  }
+ },
+ {
+  "agent": "care_plan",
+  "last_role": "tool",
+  "last_contains": "created",
+  "content": "Stalled: cardiology referral R-001 for A.S. (P001), sent 21 days ago, no appointment. I asked the front desk to chase it."
+ },
+ {
+  "agent": "care_plan",
+  "last_role": "tool",
+  "last_contains": "R-001",
+  "tool": "create_task",
+  "args": {
+   "title": "Chase cardiology referral R-001 - A.S. (P001), waiting 21 days",
+   "assignee": "Front desk",
+   "details": "Sent 21 days ago; no appointment yet.",
+   "priority": "high",
+   "dedupe_key": "chase:R-001"
+  }
+ },
+ {
+  "agent": "care_plan",
+  "last_role": "user",
+  "tool": "practice_objects",
+  "args": {
+   "action": "find",
+   "type": "referral",
+   "filters": [
+    {
+     "property": "status",
+     "op": "=",
+     "value": "sent"
+    }
+   ]
+  }
+ }
+]

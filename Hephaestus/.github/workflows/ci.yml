@@ -1,0 +1,134 @@
+# Continuous integration: every push and pull request runs the tests, the web build and a secret scan.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  api:
+    name: API tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: apps/api } }
+    services:
+      # data stores (slice 2): provisioning tests need a real PostgreSQL
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_PASSWORD: postgres }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      # a NON-superuser admin with CREATEROLE that owns its database: the least-privilege setup deployments use
+      TEST_PG_ADMIN_URL: postgresql+psycopg://heph_admin:adminpw@localhost:5432/heph
+    steps:
+      - uses: actions/checkout@v4
+      - name: Store admin role
+        env: { PGPASSWORD: postgres }
+        run: |
+          psql -h localhost -U postgres -c "create role heph_admin login createrole password 'adminpw'"
+          psql -h localhost -U postgres -c "create database heph owner heph_admin"
+      - uses: astral-sh/setup-uv@v6
+        with: { enable-cache: true, cache-dependency-glob: "apps/api/uv.lock" }
+      - run: uv python install 3.12
+      - run: uv sync --extra dev
+      - run: uv run pytest -q
+
+  core:
+    name: Core tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: apps/core } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: { enable-cache: true, cache-dependency-glob: "apps/core/uv.lock" }
+      - run: uv python install 3.12
+      - run: uv sync
+      - run: uv run --with pytest --with jinja2 pytest -q   # jinja2: optional for core, always present in API and worker
+
+  worker:
+    name: Worker tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: apps/worker } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: { enable-cache: true, cache-dependency-glob: "apps/worker/uv.lock" }
+      - run: uv python install 3.12
+      - run: uv sync
+      # the Temporal time-skipping test server is downloaded once and cached
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/temporalio
+          key: temporal-test-server-${{ runner.os }}-${{ hashFiles('apps/worker/uv.lock') }}
+      - run: uv run --with pytest --with pytest-asyncio pytest -q
+
+  web:
+    name: Web type-check and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: apps/web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/web/package-lock.json }
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build
+        env: { NEXT_TELEMETRY_DISABLED: "1" }
+      - run: npm audit --omit=dev --audit-level=high
+
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      # the free gitleaks CLI (the GitHub action needs a paid licence for organisations); rules in .gitleaks.toml
+      - name: Scan every commit for secrets
+        run: |
+          curl -fsSL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks git . --config .gitleaks.toml --redact --no-banner --exit-code 1
+
+  images:
+    name: Server images and settings
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compose file is valid
+        working-directory: infra
+        run: |
+          printf '%s\n' POSTGRES_PASSWORD=x INTERNAL_API_TOKEN=x CREDENTIALS_MASTER_KEY=x \
+            PUBLIC_APP_URL=https://h.example.com PUBLIC_BASE_URL=https://h.example.com/api \
+            AGENTFORGE_SUPERADMIN_EMAILS=a@example.com SITE_ADDRESS=h.example.com ACME_EMAIL=a@example.com > ci.env
+          docker compose -f docker-compose.prod.yml --env-file ci.env --profile graph config --quiet
+      - name: Caddyfile is valid
+        run: >
+          docker run --rm -e SITE_ADDRESS=h.example.com -e ACME_EMAIL=a@example.com
+          -v "$PWD/infra/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2.8-alpine
+          caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
+      - name: Scripts parse
+        run: bash -n infra/backup.sh && sh -n infra/postgres-init/10-stores-role.sh
+      - name: Build the API image
+        run: docker build -f apps/api/Dockerfile -t hephaestus-api:ci .
+      - name: Build the worker image
+        run: docker build -f apps/worker/Dockerfile -t hephaestus-worker:ci .
+      - name: Build the web image
+        run: docker build -f apps/web/Dockerfile --build-arg API_PROXY_URL=http://api:8000 -t hephaestus-web:ci .
+      - name: API image starts its embedding model and imports cleanly
+        run: >
+          docker run --rm -e KNOWLEDGE_MODEL_CACHE_DIR=/app/models -e DATABASE_URL=sqlite:////tmp/ci.db
+          -e STORAGE_LOCAL_DIR=/tmp/storage hephaestus-api:ci
+          python -c "from app.main import app; from app.services import embeddings; print(len(embeddings.embed(['hello'])[0]))"

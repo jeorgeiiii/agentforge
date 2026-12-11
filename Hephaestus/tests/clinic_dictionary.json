@@ -1,0 +1,135 @@
+{
+  "today": "2026-11-13",
+  "timezone": "America/Chicago",
+  "currency": "USD",
+  "notes": "Synthetic test clinic. Result flags: N normal, H/L abnormal, HH/LL critical; abn_flag can be empty - then compare result_val with ref_low/ref_high. A result is unreviewed when reviewed_by is NULL. An order has no result when no lab_res row has its ord_id. Patient name = first_nm + last_nm.",
+  "policies": {
+    "lab_turnaround_days": "7",
+    "stat_turnaround_hours": "24",
+    "abnormal_follow_up_days": "30",
+    "referral_appointment_days": "14",
+    "referral_report_days": "10",
+    "reminder_days_before": "2"
+  },
+  "masking": {
+    "first_nm": "initials",
+    "last_nm": "initials",
+    "dob": "age",
+    "phone": "last4",
+    "email": "hide"
+  },
+  "concepts": {
+    "patient": {
+      "table": "pt_demographics",
+      "columns": {
+        "id": "pt_id",
+        "name": "first_nm",
+        "date_of_birth": "dob",
+        "sex": "sex",
+        "phone": "phone",
+        "primary_clinician": "pcp_id"
+      },
+      "notes": "mrn is the chart number; family name in last_nm"
+    },
+    "clinician": {
+      "table": "providers",
+      "columns": {
+        "id": "prov_id",
+        "name": "prov_name",
+        "role": "credential"
+      }
+    },
+    "appointment": {
+      "table": "sched_appt",
+      "columns": {
+        "id": "appt_id",
+        "patient": "pt_id",
+        "clinician": "prov_id",
+        "start": "appt_start",
+        "type": "appt_type",
+        "status": "appt_status"
+      },
+      "notes": "end = appt_start + appt_len_min minutes; statuses: booked, completed, no-show, cancelled"
+    },
+    "encounter": {
+      "table": "visits",
+      "columns": {
+        "id": "enc_id",
+        "patient": "pt_id",
+        "clinician": "prov_id",
+        "date": "enc_dt",
+        "reason": "reason",
+        "note_status": "note_status"
+      },
+      "notes": "note_status open = note not signed yet"
+    },
+    "lab_order": {
+      "table": "lab_ord",
+      "columns": {
+        "id": "ord_id",
+        "patient": "pt_id",
+        "ordered_by": "ordering_prov",
+        "test_name": "test_desc",
+        "test_code": "loinc",
+        "ordered_at": "ordered_ts",
+        "priority": "priority",
+        "status": "ord_status"
+      }
+    },
+    "lab_result": {
+      "table": "lab_res",
+      "columns": {
+        "id": "res_id",
+        "order": "ord_id",
+        "patient": "pt_id",
+        "test_name": "test_desc",
+        "value": "result_val",
+        "unit": "units",
+        "flag": "abn_flag",
+        "resulted_at": "resulted_ts",
+        "reviewed_by": "reviewed_by",
+        "reviewed_at": "reviewed_ts"
+      },
+      "notes": "reference range = ref_low .. ref_high"
+    },
+    "problem": {
+      "table": "prob_list",
+      "columns": {
+        "patient": "pt_id",
+        "description": "dx_desc",
+        "code": "icd10",
+        "status": "dx_status",
+        "noted_on": "onset"
+      }
+    },
+    "medication": {
+      "table": "med_list",
+      "columns": {
+        "patient": "pt_id",
+        "name": "med_name",
+        "dose": "sig",
+        "status": "med_status",
+        "start": "start_dt"
+      }
+    },
+    "referral": {
+      "table": "referrals",
+      "columns": {
+        "id": "ref_id",
+        "patient": "pt_id",
+        "to": "refer_to",
+        "sent_on": "ref_sent_dt",
+        "status": "ref_status",
+        "report_received_on": "report_rcvd_dt"
+      },
+      "notes": "seen_dt = patient seen by the specialist; report_reviewed_by NULL = report not reviewed"
+    },
+    "policy": {
+      "table": "practice_settings",
+      "columns": {
+        "name": "setting",
+        "value": "value"
+      }
+    }
+  }
+}
